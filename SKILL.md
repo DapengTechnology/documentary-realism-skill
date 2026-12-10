@@ -125,10 +125,17 @@ When the user supplies a reference image (e.g., a stadium concert photo):
 - Do **not** copy people, outfits, choreography, text, or logos from the reference image unless the user explicitly asks to.
 - Upgrade vague venue terms (like `massive arena`) to structurally specific descriptors and forbid `small venue, sparse crowd, empty upper tiers, flat stage` in the Negative Prompt.
 
+### E. Authentic Handwriting & Causal Stroke Emergence (真实手写与落笔出字)
+Whenever a subject writes on a chalkboard, whiteboard, or notebook, video models often render overly neat printed typography or pre-paint the text onto the surface before the hand reaches it. Enforce strict physical writing causality:
+- **Blank surface before contact**: Explicitly state that the target writing area starts **completely blank** before the chalk/pen tip touches it.
+- **Strict stroke-behind-tip causality**: Specify that every mark appears **only at and strictly behind the moving tip in real time**, stroke by stroke—never ahead of the hand and never pre-written before the tip passes over it.
+- **Keep stroke volume physically realistic for the beat**: Within a 3–4s beat, write only a short symbol or final line (e.g., `P = NP`) rather than multiple long equations so the model does not shortcut by pre-rendering text.
+- **Imperfect human handwriting (never typeset)**: Never describe handwriting as `clean`, `neat`, or `crisp`. Explicitly request `natural, slightly rushed, uneven human handwriting with varied chalk pressure, subtle slant, slight irregularities in size and line thickness, and rough matte chalk dust`—and exclude `printed font, computer typography, overly neat textbook handwriting, text appearing before the chalk tip touches the board, pre-written text being traced over, premature letters popping in ahead of the hand` in the Negative Prompt.
+
 ---
 
 ## Revision Discipline
 
 - When the user gives a short follow-up tweak (e.g., `"英文"`, `"要求亚洲女生"`, `"分成2个10s"`, `"一个一个鼓励，不要一拥而上"`, `"出去前很平常，出去后自信反差"`), apply the change cleanly while keeping all previously established constraints intact.
-- Never silently drop the **No Dialogue** audio rule, **clean pore-level skin realism**, **walking direction & spatial geography lock**, **single-instance character integrity (no cloning)**, or **outfit/identity continuity** during rewrites.
+- Never silently drop the **No Dialogue** audio rule, **clean pore-level skin realism**, **walking direction & spatial geography lock**, **single-instance character integrity (no cloning)**, **authentic handwriting causality (when writing appears)**, or **outfit/identity continuity** during rewrites.
 - End each major revision with a 1–2 sentence director's note highlighting the critical control point (and optionally a concise control-keyword line when helpful).

@@ -43,6 +43,13 @@ Never clone the protagonist, leave a residual copy at a desk, or duplicate ident
 ```
 **Compact control keywords**: `Single instance of protagonist only, visibly empty vacated desk, visually distinct extras, zero cloning or doppelgangers.`
 
+### Authentic Handwriting & Causal Stroke Lock Block
+```text
+Handwriting & Physical Causality — Extremely Important:
+The target area on the [chalkboard/whiteboard/notebook page] is completely blank before the [chalk/pen] tip touches it. Each stroke appears strictly in real time at and directly behind the moving tip—never ahead of the hand, never pre-written or popping in before the tip physically passes over that spot. The handwriting looks authentically human and unpolished: slightly hurried, mildly uneven letter sizing and spacing, subtle natural slant, varying chalk pressure and stroke thickness, and powdery matte chalk texture—never like printed font or textbook typography.
+```
+**Compact control keywords**: `Blank surface before tip contact, strokes appear strictly behind moving tip, uneven hurried human handwriting, no pre-written text or printed font.`
+
 ### One-by-One Sequential Interaction Control Block
 ```text
 CRITICAL INTERACTION RULE:
@@ -78,6 +85,8 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
   `Small indoor venue, sparse spectators, empty upper seating sections, missing upper tiers, flat or shallow stage layout, duplicated audience members, frozen crowd, artificial light sticks, unrealistic stadium proportions, excessive CGI.`
 - **Add for Sci-Fi / Space Reveal**:
   `Video game graphics, unrealistic Earth, distorted satellite, incorrect planetary proportions, excessive lens flare, inconsistent room layout, early sci-fi foreshadowing.`
+- **Add for Chalkboard / Notebook Handwriting Scenes**:
+  `Printed font, computer typography, overly neat textbook handwriting, perfectly aligned digital text, text appearing before the chalk tip touches the board, pre-written text being traced over, premature letters popping in ahead of the hand, floating text overlay.`
 
 ---
 
