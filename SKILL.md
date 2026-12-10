@@ -59,9 +59,10 @@ Build every full prompt in this exact order:
 
 ## Core Realism Rules (Always On)
 
-### 1. Microscopic Human & Skin Realism
-Never describe a face as merely "beautiful" or "realistic." Anchor concrete documentary skin details:
-- Clearly visible natural facial pores, fine facial hairs, subtle skin imperfections, natural skin tone variations, under-eye texture, subtle creases around the eyes.
+### 1. Microscopic Human & Skin Realism (Clean, Healthy Texture)
+Never describe a face as merely "beautiful" or "realistic." Anchor concrete documentary skin details while keeping the complexion naturally clear and healthy:
+- Fine visible natural facial pores, delicate fine facial hairs, clean healthy skin texture, natural skin tone variations, subtle under-eye texture, and delicate creases around the eyes.
+- **Avoid acne/blemish over-triggering**: Do **not** use vague phrases like `skin imperfections` or `blemishes` in positive prompts (video models often overcorrect by generating noticeable acne/pimples). Explicitly describe a naturally clear, healthy complexion alongside fine visible pores, and exclude `heavy acne, pimples, noticeable blemishes, breakouts, acne scars, rough blotchy skin` in the Negative Prompt.
 - Environment-matched physiological cues: cold-flushed cheeks and reddened nose, tiny snowflakes on eyelashes, visible breath vapor in cold air, or subtle perspiration under backstage/stage lights.
 - Natural blinking, realistic eye reflections, and tiny facial muscle movements.
 - Explicitly forbid beauty filters, airbrushed/waxy/plastic skin, and excessive makeup.

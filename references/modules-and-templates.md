@@ -9,7 +9,7 @@ Use these modular blocks and blueprints when composing or revising documentary r
 ### Microscopic Human & Skin Realism Block
 ```text
 Human Realism — Extremely Important:
-Preserve authentic documentary human appearance with clearly visible natural facial pores, fine facial hairs, subtle skin imperfections, natural skin tone variations, realistic under-eye texture, delicate creases around the eyes, realistic eyelashes, natural blinking, and subtle facial muscle movements. No beauty filters, no skin smoothing, no airbrushed or waxy skin, no artificial polish.
+Preserve authentic documentary human appearance with clean, healthy natural skin texture, fine visible facial pores, delicate fine facial hairs, natural skin tone variations, realistic under-eye texture, subtle creases around the eyes, realistic eyelashes, natural blinking, and subtle facial muscle movements. Naturally clear complexion without acne or blemishes; no beauty filters, no skin smoothing, no airbrushed or waxy skin, no artificial polish.
 ```
 *(Add environment-specific cues as needed: `cheeks naturally flushed from the cold, tiny snowflakes on eyelashes, visible breath vapor` OR `subtle perspiration under warm practical and stage lights`.)*
 
@@ -52,7 +52,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Negative Prompt Bank
 - **Universal Documentary Core**:
-  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
@@ -95,7 +95,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert)
 - **Part 1 — The Ordinary Walk (10s)**:
-  - `0–2s`: Dim backstage corridor; realistic close-up (pores, subtle imperfections); casual, ordinary walk with relaxed shoulders.
+  - `0–2s`: Dim backstage corridor; realistic close-up (fine visible pores, clean natural skin texture); casual, ordinary walk with relaxed shoulders.
   - `2–8s`: Backward handheld tracking; sequential one-by-one encouragement (male dancer shoulder pat → pause → female performer reassuring pat → pause → crew member double pat → pause → dancer quick high-five) with `CRITICAL INTERACTION RULE`; she keeps walking with small smiles/nods.
   - `8–10s`: Corridor darkens; bright stage lights spill through black curtains; distant cheering swells; rear follow ending right before she crosses the curtain (do not reveal stadium yet).
 - **Part 2 — The Transformation (10s)**:
