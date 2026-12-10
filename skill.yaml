@@ -1,0 +1,5 @@
+name: "documentary-video-prompts"
+title: "Documentary Video Prompts"
+description: "Write ultra-realistic documentary-style video prompts with timed scenes, no-dialogue audio, and series continuity, then generate the clips."
+category: "Media"
+include_in_prompt: true
