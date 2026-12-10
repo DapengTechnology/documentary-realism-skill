@@ -30,9 +30,9 @@ No background music, no artificial dramatic soundtrack, no synthetic sound effec
 ```text
 Movement & Spatial Continuity Lock — Extremely Important:
 Fix the spatial geography clearly: [e.g., strictly ahead lies Landmark A (open athletic field); strictly behind lies Landmark B (shaded brick walkway); to the right lies Landmark C (storefront/classroom building)]. Each landmark exists in only one fixed direction—never let the forward scene duplicate or reappear behind the subjects.
-Maintain one consistent walking direction throughout the clip ([e.g., walking steadily straight forward away from the camera / steadily toward the backward-tracking camera / steadily from left to right across the frame]). Keep the camera strictly on one consistent side of the 180-degree axis without crossing over. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.]
+Maintain one consistent walking direction throughout the clip ([e.g., walking steadily straight forward away from the camera / steadily toward the backward-tracking camera / steadily from left to right across the frame]). Keep the camera strictly on one consistent side of the 180-degree axis without crossing over. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.] [For boarding/entering through a doorway: strictly one-way entry—once inside the new space, remain permanently inside; never step back out, retreat back down, or bounce backward across the threshold.]
 ```
-**Compact control keywords**: `Fixed spatial geography, distinct front-vs-back landmarks, consistent walking direction, locked 180-degree camera axis, fixed left-right positioning, no unmotivated turns or duplicated backgrounds.`
+**Compact control keywords**: `Fixed spatial geography, distinct front-vs-back landmarks, consistent walking direction, locked 180-degree camera axis, fixed left-right positioning, strictly one-way entry with no bounce-back.`
 
 ### Single-Instance Character Lock Block (Zero Cloning)
 ```text
@@ -49,6 +49,13 @@ Handwriting & Physical Causality — Extremely Important:
 The target area on the [chalkboard/whiteboard/notebook page] is completely blank before the [chalk/pen] tip touches it. Each stroke appears strictly in real time at and directly behind the moving tip—never ahead of the hand, never pre-written or popping in before the tip physically passes over that spot. The handwriting looks authentically human and unpolished: slightly hurried, mildly uneven letter sizing and spacing, subtle natural slant, varying chalk pressure and stroke thickness, and powdery matte chalk texture—never like printed font or textbook typography.
 ```
 **Compact control keywords**: `Blank surface before tip contact, strokes appear strictly behind moving tip, uneven hurried human handwriting, no pre-written text or printed font.`
+
+### Firearms & Strict Right-Side Ejection Lock Block
+```text
+Ballistics & Strict Right-Side Ejection Lock — Extremely Important:
+The firearm's ejection port sits strictly on the RIGHT side of the receiver (or top-right of the pistol slide). On each individual shot, exactly ONE small empty spent brass shell casing ejects strictly outward to the RIGHT edge of the frame (2 to 4 o'clock direction)—NEVER flying toward the left side of the screen, NEVER spraying casings across both left and right sides. Fired bullets travel supersonically and are completely INVISIBLE in flight; NEVER render whole brass cartridges or visible shell casings exiting forward from the muzzle. Only a tiny brief wisp of pale grey propellant smoke exits forward from the barrel tip—zero giant cartoonish orange fireballs, zero video-game HUD or crosshair.
+```
+**Compact control keywords**: `Single empty brass casing ejecting strictly to the right only, clear left frame, invisible supersonic bullets, no whole cartridges exiting muzzle, raw optical lens with zero HUD.`
 
 ### One-by-One Sequential Interaction Control Block
 ```text
@@ -76,7 +83,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Negative Prompt Bank
 - **Universal Documentary Core**:
-  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, stepping back out after entering, bouncing backward out of doorway, retreating back down after boarding, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
@@ -87,6 +94,8 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
   `Video game graphics, unrealistic Earth, distorted satellite, incorrect planetary proportions, excessive lens flare, inconsistent room layout, early sci-fi foreshadowing.`
 - **Add for Chalkboard / Notebook Handwriting Scenes**:
   `Printed font, computer typography, overly neat textbook handwriting, perfectly aligned digital text, text appearing before the chalk tip touches the board, pre-written text being traced over, premature letters popping in ahead of the hand, floating text overlay.`
+- **Add for Tactical / Firearms & NVG Scenes**:
+  `Shell casings flying to the left, casings spraying across both left and right sides, excessive brass confetti shower, whole brass cartridges flying out of the muzzle, bullets turning into shell casings, visible brass shells exiting the barrel, giant cartoonish orange muzzle fireballs, video game HUD, crosshair, ammo counter, minimap, flat cartoonish neon-green filter, Call of Duty aesthetics.`
 
 ---
 
