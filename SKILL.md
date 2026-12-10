@@ -83,6 +83,12 @@ Video models frequently scramble geography when subjects shift direction—for e
 - **Lock relative left/right positions for pairs**: When filming two people (e.g., a couple walking side by side), explicitly lock who is on the **left** and who is on the **right** throughout the clip and across all parts.
 - **Forbid unmotivated turns — ground every story-motivated turn in a distinct target space**: Never let subjects randomly reverse direction, meander, or U-turn mid-walk. A direction change is allowed **only when driven by a concrete story beat** (e.g., pausing to step into a shop on the right, turning into a building doorway)—and must be written explicitly as `decelerate/pause → clear visual cue on a specific side (e.g., café doorway on the right) → single deliberate turn into that distinct space` so the background updates logically instead of repeating the same scene. Exclude `unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning` in the Negative Prompt.
 
+### 5. Single-Instance Character Integrity & Zero Cloning (人物唯一性锁，防分身复制)
+When a protagonist moves from one spot to another (e.g., rising from a desk to walk to a chalkboard) or shares a room with background extras, video models frequently hallucinate a "residual clone" of the exact same person still seated/lying at the desk or copy the protagonist's face/outfit onto other people. Prevent character duplication structurally:
+- **Explicitly declare exact headcount & empty furniture**: In solo scenes, explicitly state `Only ONE single person is present in the entire room; every other desk and chair is completely empty`. Whenever the subject leaves a seat/spot, explicitly write `leaving the chair and desk visibly empty behind them`.
+- **Differentiate secondary characters visually**: When other people enter or appear in the same frame, give them clearly distinct age, build, hair, and clothing colors from the protagonist, and explicitly state `no other person resembles the protagonist or wears the same outfit`.
+- **Exclude cloning in Negative Prompt**: Always include `duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces` in the Negative Prompt.
+
 ---
 
 ## Specialized Craft Modules (Apply When Relevant)
@@ -124,5 +130,5 @@ When the user supplies a reference image (e.g., a stadium concert photo):
 ## Revision Discipline
 
 - When the user gives a short follow-up tweak (e.g., `"英文"`, `"要求亚洲女生"`, `"分成2个10s"`, `"一个一个鼓励，不要一拥而上"`, `"出去前很平常，出去后自信反差"`), apply the change cleanly while keeping all previously established constraints intact.
-- Never silently drop the **No Dialogue** audio rule, **clean pore-level skin realism**, **walking direction & camera axis lock**, or **outfit/identity continuity** during rewrites.
+- Never silently drop the **No Dialogue** audio rule, **clean pore-level skin realism**, **walking direction & spatial geography lock**, **single-instance character integrity (no cloning)**, or **outfit/identity continuity** during rewrites.
 - End each major revision with a 1–2 sentence director's note highlighting the critical control point (and optionally a concise control-keyword line when helpful).

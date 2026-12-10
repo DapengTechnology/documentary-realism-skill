@@ -34,6 +34,15 @@ Maintain one consistent walking direction throughout the clip ([e.g., walking st
 ```
 **Compact control keywords**: `Fixed spatial geography, distinct front-vs-back landmarks, consistent walking direction, locked 180-degree camera axis, fixed left-right positioning, no unmotivated turns or duplicated backgrounds.`
 
+### Single-Instance Character Lock Block (Zero Cloning)
+```text
+Character Integrity Lock — Extremely Important:
+[For solo scenes: Only ONE single person is present in the entire space; all other desks, chairs, and seats remain completely empty. When the subject stands up or moves away, the desk/chair they left remains visibly empty behind them.]
+[For multi-person scenes: The protagonist appears ONLY ONCE in the frame (e.g., asleep alone at one back desk). Every other person in the scene has clearly distinct age, facial features, hair, and contrasting clothing—never resembling or duplicating the protagonist.]
+Never clone the protagonist, leave a residual copy at a desk, or duplicate identical people across seats.
+```
+**Compact control keywords**: `Single instance of protagonist only, visibly empty vacated desk, visually distinct extras, zero cloning or doppelgangers.`
+
 ### One-by-One Sequential Interaction Control Block
 ```text
 CRITICAL INTERACTION RULE:
@@ -60,7 +69,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Negative Prompt Bank
 - **Universal Documentary Core**:
-  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
