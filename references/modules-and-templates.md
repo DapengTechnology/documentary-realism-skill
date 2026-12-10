@@ -26,6 +26,14 @@ Only natural environmental sounds:
 No background music, no artificial dramatic soundtrack, no synthetic sound effects, no character voices.
 ```
 
+### Movement Direction, Spatial Geography & Camera Axis Lock Block
+```text
+Movement & Spatial Continuity Lock — Extremely Important:
+Fix the spatial geography clearly: [e.g., strictly ahead lies Landmark A (open athletic field); strictly behind lies Landmark B (shaded brick walkway); to the right lies Landmark C (storefront/classroom building)]. Each landmark exists in only one fixed direction—never let the forward scene duplicate or reappear behind the subjects.
+Maintain one consistent walking direction throughout the clip ([e.g., walking steadily straight forward away from the camera / steadily toward the backward-tracking camera / steadily from left to right across the frame]). Keep the camera strictly on one consistent side of the 180-degree axis without crossing over. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.]
+```
+**Compact control keywords**: `Fixed spatial geography, distinct front-vs-back landmarks, consistent walking direction, locked 180-degree camera axis, fixed left-right positioning, no unmotivated turns or duplicated backgrounds.`
+
 ### One-by-One Sequential Interaction Control Block
 ```text
 CRITICAL INTERACTION RULE:
@@ -52,7 +60,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Negative Prompt Bank
 - **Universal Documentary Core**:
-  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
@@ -111,5 +119,6 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 | 人物 | 同一韩国年轻女艺人（面部特征锁定） | 完全一致（身份、五官、发型、妆容锁定） |
 | 服装 | 简约写实韩式舞台服 | 完全一致（严禁换装） |
 | 气场状态 | 普通人平常走路、松弛低调 | 跨过幕布瞬间切换为挺拔自信的巨星气场 |
+| 行进方向与轴线 | 沿直线持续向前走向舞台入口（不掉头、不越轴） | 承接同一向前方向穿过幕布走上延伸台（方向一致） |
 | 镜头运动 | 后台前方倒退跟拍 → 结尾切至背后跟拍 | 延续背后跟拍穿过幕布 → 前方倒退 → 360°环绕拉远 |
 | 衔接帧 | 背对镜头即将跨过黑色幕布（不提前露体育场） | 延续同一跨步动作穿过黑色幕布，瞬间揭示体育场 |
