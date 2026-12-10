@@ -1,5 +1,5 @@
 name: "documentary-video-prompts"
-title: "Documentary Video Prompts"
-description: "Write ultra-realistic documentary-style video prompts with timed scenes, no-dialogue audio, and series continuity, then generate the clips."
+title: "Documentary Realism Video Prompt Writer"
+description: "Write and refine ultra-realistic observational documentary video generation prompts with five-part structure, microscopic skin realism, strictly no-dialogue ambient audio, contrast engineering, one-by-one interactions, and multi-clip continuity."
 category: "Media"
 include_in_prompt: true

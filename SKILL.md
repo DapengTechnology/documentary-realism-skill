@@ -1,79 +1,119 @@
-# Documentary Video Prompts
+---
+name: documentary-video-prompts
+description: >-
+  Write and refine ultra-realistic observational documentary video generation prompts
+  (for Seedance, Sora, Veo, Kling, Runway, etc.) with five-part structure, timed scene
+  breakdowns, microscopic skin/pore realism, strictly no-dialogue ambient audio,
+  visual/presence contrast, one-by-one sequential interactions, and multi-clip series
+  continuity. Use when writing, translating, splitting, or revising documentary-style
+  video prompts, pitching everyday documentary topics, or writing companion short-video
+  copy (纪录片质感视频提示词、超写实纪录片、毛孔真实感、无对白环境音、分镜时间轴、
+  反差感、后台上台、日常切片、10秒分段续写).
+---
 
-## Shape the prompt
+# Documentary Realism Video Prompt Writer
 
-- Build every prompt from the same five parts in this order.
+Write copy-ready, ultra-realistic observational documentary video prompts. Focus purely on prompt craft and directorial control—do not invoke proprietary video-generation APIs unless the user explicitly asks to render a video with a separate tool.
 
-  - A one line premise that names the performer, the place, and the documentary framing.
-  - Timed scenes such as 0 to 2 seconds, 2 to 8 seconds, and 8 to 10 seconds, with one clear action in each scene.
-  - A cinematography part that names the camera behavior, the lighting, the skin detail, and the color treatment.
-  - An audio part that lists only the environmental sounds you want and states that no one speaks.
-  - A negative prompt that names everything to exclude, such as plastic skin, beauty filters, dialogue, singing, narration, subtitles, and watermarks.
+## Workflow & Modes
 
-## Keep it documentary real
+Identify what the user needs and respond directly in that mode:
 
-- Write the performer as an ordinary person first, with relaxed shoulders, natural arm movement, and an unhurried pace, and let confidence appear only after the stage lights hit.
+1. **Write a new prompt**: Build the complete five-part prompt from the user's premise.
+2. **Revise an existing prompt**: Change only the requested dimension (e.g., ethnicity, skin pore detail, pacing, contrast, one-by-one interactions, stage scale) while preserving all previously locked rules (especially no-dialogue audio and continuity).
+3. **Split or continue a series**: Break a sequence into linked 10s or 15s parts (`Part 1`, `Part 2`, `Part 3`...) with explicit continuity locks and a handoff table.
+4. **Translate / localize**: Convert seamlessly between English and Chinese without losing concrete cinematography, skin-detail, or negative-prompt constraints.
+5. **Pitch everyday documentary topics**: Offer grounded "ordinary slice-of-life" concepts (unscripted, anti-melodramatic, reliant on light, micro-expressions, and ambient sound) plus 2–3 series umbrellas.
+6. **Companion social copy**: When asked (e.g., Douyin / Xiaohongshu caption), write concise, grounded copy that matches the film's quiet-to-powerful tone plus relevant hashtags.
 
-- Ask for visible pores, fine facial hairs, subtle skin imperfections, natural blinking, and small muscle movements, and forbid polished skin and exaggerated expressions.
+**Default output language**: Write the video prompt in **English** (best model adherence across Seedance, Sora, Veo, Kling, etc.) unless the user asks for Chinese or bilingual output. Wrap the prompt in a clean code block so it is ready to copy, followed by a brief 1–3 line director's note highlighting the key control points.
 
-- Keep every interaction unscripted in feel, with small smiles and brief nods instead of posed gestures.
+---
 
-- Keep the camera handheld and observational, with natural shake and continuous movement, and forbid music video framing and artificial slow motion.
+## Five-Part Prompt Structure
 
-## Keep a series continuous
+Build every full prompt in this exact order:
 
-- Carry the same performer across clips by naming identical facial identity, hairstyle, makeup, stage outfit, and body proportions in every prompt.
+1. **Premise & Framing**
+   - Documentary aesthetic reference (e.g., BBC Earth / National Geographic / observational behind-the-scenes documentary, candid unscripted footage—never a commercial or staged MV).
+   - Subject identity: age, ethnicity/facial anatomy (e.g., natural East Asian / Chinese / Korean facial features), hair, understated makeup, realistic clothing.
+   - Setting & atmosphere, plus target duration (`Duration: 10 seconds` / `15 seconds`) when timed.
+   - For `Part 2+` clips: open with `Continue seamlessly from Part N` and restate identical facial identity, hairstyle, makeup, outfit, body proportions, and venue.
+2. **Scenes / Timed Timeline**
+   - For single timed clips (10s / 15s): use explicit time spans such as `0–2s`, `2–8s`, `8–10s` (or `0–4s`, `4–7s`, `7–11s`, `11–15s`), with one clear physical action and camera move per beat.
+   - For longer multi-scene concepts: use numbered scenes (`Scene 1` through `Scene N`) with concrete visual beats, alternating intimate close-ups and environmental wide shots.
+3. **Cinematography & Visual Style**
+   - Camera behavior: observational handheld tracking, subtle natural shake, 35mm documentary lens, natural camera operator positioning, shallow depth of field for close-ups, continuous movement without abrupt cuts.
+   - Lighting & color: natural daylight or imperfect practical lighting, physically accurate shadows, true-to-life muted color grading, 4K HDR photorealism.
+   - Explicit anti-gloss reminders: avoid commercial advertising polish, music video framing, and artificial slow motion.
+4. **Audio — Absolutely No Dialogue (Default Hard Rule)**
+   - Unless the user explicitly asks for speech or music, **always** enforce:
+     - `No dialogue, no speaking, no narration, no voice-over, no singing, no whispered words, no intelligible speech.`
+     - All characters remain completely silent throughout.
+     - No background music, no artificial dramatic soundtrack, no synthetic SFX.
+   - List 5–8 concrete, scene-specific **diegetic environmental sounds** (e.g., wind, snow crunching, breathing, rustling bedsheets, slippers on floor, door handle clicking, backstage footsteps, fabric movement, soft hand-on-shoulder pats, distant-to-roaring stadium cheering, arena reverberation).
+5. **Negative Prompt**
+   - Always exclude AI gloss, identity drift, broken physics, wrong ethnicity (if specified), staged/robotic crowds, and unwanted audio/overlays.
 
-- Treat the same performer as the default for every prompt in this style, unless the user says otherwise, and resume from the latest snapshot without being asked.
+---
 
-- Never let the outfit change between clips, and state that rule in the prompt itself.
+## Core Realism Rules (Always On)
 
-- Continue a series by passing the latest snapshot id as `resume_from_snapshot_id` to `media.generate_video`, so the next clip keeps the same performer and setting.
+### 1. Microscopic Human & Skin Realism
+Never describe a face as merely "beautiful" or "realistic." Anchor concrete documentary skin details:
+- Clearly visible natural facial pores, fine facial hairs, subtle skin imperfections, natural skin tone variations, under-eye texture, subtle creases around the eyes.
+- Environment-matched physiological cues: cold-flushed cheeks and reddened nose, tiny snowflakes on eyelashes, visible breath vapor in cold air, or subtle perspiration under backstage/stage lights.
+- Natural blinking, realistic eye reflections, and tiny facial muscle movements.
+- Explicitly forbid beauty filters, airbrushed/waxy/plastic skin, and excessive makeup.
 
-- Remember that one clip runs about 10 seconds, so time the scenes to fit, and make at most 6 videos per user message.
+### 2. Restrained, Unscripted Performance
+- Favor quiet, authentic micro-expressions (exhaustion, focus, calm relief, subtle curiosity, understated amazement) over theatrical acting.
+- **Direct eye-contact ("look at lens") beat**: When a subject turns to look at the camera, hold direct eye contact for ~2 seconds with natural blinking and no forced smile, then shift the gaze away naturally.
+- For everyday slice-of-life scenes, treat the camera as an invisible observer—no posing for the lens.
 
-## Stage interactions one at a time
+### 3. Demographic & Identity Precision
+- When the user specifies an Asian, Chinese, or Korean subject, describe the facial structure and features explicitly in the premise and close-ups (e.g., `natural East Asian facial features, dark brown eyes, natural black hair`), and exclude mismatched traits (e.g., `Western facial features, Caucasian appearance`) in the Negative Prompt.
 
-- Let only one person approach and interact with the performer at a time.
+---
 
-- Finish each interaction completely before the next person appears, with a clear interval between them.
+## Specialized Craft Modules (Apply When Relevant)
 
-- Never let several people approach at once, surround the performer, or touch the performer at the same time.
+For ready-to-paste control blocks, negative-prompt banks, and full worked examples across all four documentary archetypes, read [references/modules-and-templates.md](./references/modules-and-templates.md).
 
-- Keep the performer walking forward through every interaction, responding with small smiles and nods without stopping.
+### A. Visual & Presence Contrast (反差感)
+Use explicit contrast engineering whenever the prompt hinges on a dramatic shift:
+- **Mundane-to-Extraordinary Reveal** (e.g., ordinary bedroom opening onto Earth & a satellite in outer space): Keep the opening segment completely ordinary, lived-in, even slightly boring (wrinkled sheets, slippers, bedside table, soft daylight). **Never foreshadow** the twist before the reveal moment (e.g., door opening).
+- **Ordinary-to-Spotlight Presence Shift** (e.g., backstage girl → stadium headliner):
+  - Before the threshold/curtain: explicitly lock ordinary posture—relaxed shoulders, natural arm swing, unhurried pace, casual understated demeanor; forbid model walking, posing, or early confidence.
+  - Immediately after crossing the threshold: shift to upright posture, lifted head/chin, open shoulders, purposeful stride, composed charismatic gaze—effortless and believable, never theatrical.
+  - Include a dedicated `Visual Contrast — Extremely Important` block summarizing the exact before vs. after body language.
 
-## Handle reference images
+### B. One-by-One Sequential Interactions (逐个互动，不拥挤)
+When a walking subject receives encouragement or interacts with multiple passersby (e.g., backstage corridor shoulder pats & high-fives):
+- Track backward in front of the subject continuously so their face and forward momentum stay central.
+- Write out each person **individually in chronological order** (`First... After he has completely passed and moved away... After another brief interval... Finally...`).
+- Append a `CRITICAL INTERACTION RULE` block stating:
+  - Only **ONE** person approaches and interacts at any moment.
+  - Each person completely moves away before the next appears, with a clear interval between them.
+  - Never allow crowding, surrounding, simultaneous approaches, simultaneous touching, or synchronized gestures.
+  - The subject never stops walking—responding only with small smiles and brief nods.
 
-- Pass a supplied image as a `kind: image` entry in the prompt, and state in the text entry exactly what it is a reference for.
+### C. Multi-Part Series Splitting & Seamless Handoff (多段 10s/15s 拆分)
+When splitting a story into linked 10s or 15s clips (`Part 1`, `Part 2`, ...):
+- **Identity & Outfit Lock**: State explicitly in every continuation prompt that facial identity, hairstyle, makeup, **outfit**, body proportions, and venue remain identical; never let clothing change between clips unless requested.
+- **Cut-Boundary Handoff**: End `Part 1` right before a major spatial reveal or threshold (e.g., walking toward the black stage curtain from behind without showing the stadium yet); begin `Part 2` on that exact same motion crossing the threshold so edits stitch cleanly without position jumps.
+- **Handoff Table**: After the prompts, include a compact markdown table comparing `Part 1` and `Part 2` across: Subject (人物), Outfit (服装), Camera (镜头), Setting (场景), and End/Start Handoff Frame (衔接帧).
 
-- Treat an uploaded photo as a reference for the stage type only, such as the domed stadium, the long runway, the multi-tier seating, and the light stick ocean, unless the user says otherwise.
+### D. Reference Image Scene Translation (参考图场景提取)
+When the user supplies a reference image (e.g., a stadium concert photo):
+- Extract and describe **only the architectural scale, spatial layout, lighting, and crowd atmosphere** (e.g., `gigantic multi-tier 360-degree enclosed stadium with stacked curved seating, extended central runway, reflective black flooring, overhead lighting rigs, and an endless ocean of shimmering blue/purple/pink/white LED light sticks`).
+- Do **not** copy people, outfits, choreography, text, or logos from the reference image unless the user explicitly asks to.
+- Upgrade vague venue terms (like `massive arena`) to structurally specific descriptors and forbid `small venue, sparse crowd, empty upper tiers, flat stage` in the Negative Prompt.
 
-- Never take people, clothing, dance moves, or text and logos from a stage reference image.
+---
 
-## Generate and deliver
+## Revision Discipline
 
-- Send the user request to `media.generate_video` verbatim as a single text entry, with image entries in the order the user gave them, and do not rewrite, expand, or summarize it.
-
-- Present the finished clip with one markdown image line on its own line, using the sandbox URL built from the returned local path.
-
-- Tell the user when a multi-scene request was squeezed into one 10 second clip, and offer to make each scene its own clip.
-
-## Fix what came out wrong
-
-- When the user flags a problem, such as a changed outfit, regenerate that clip with an explicit lock instruction added to the prompt.
-
-- Resume from the snapshot whose outfit is correct, so the fix keeps the right clothing.
-
-- Change only what the user flagged, and leave the rest of the prompt untouched.
-
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
-## Alternatives for better results
-
-- Split a long sequence into timed 10 second clips, one per beat, and resume each from the previous snapshot to keep the series seamless.
-
-- Offer to redo a single beat when one interaction comes out crowded or one detail is wrong, instead of regenerating the whole sequence.
+- When the user gives a short follow-up tweak (e.g., `"英文"`, `"要求亚洲女生"`, `"分成2个10s"`, `"一个一个鼓励，不要一拥而上"`, `"出去前很平常，出去后自信反差"`), apply the change cleanly while keeping all previously established constraints intact.
+- Never silently drop the **No Dialogue** audio rule, **skin pore realism**, or **outfit/identity continuity** during rewrites.
+- End each major revision with a 1–2 sentence director's note highlighting the critical control point (and optionally a concise control-keyword line when helpful).

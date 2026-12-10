@@ -1,0 +1,115 @@
+# Reusable Prompt Modules & Worked Archetypes
+
+Use these modular blocks and blueprints when composing or revising documentary realism video prompts. Adapt details to the user's exact subject and setting rather than pasting irrelevant terms verbatim.
+
+---
+
+## 1. Reusable Control Blocks
+
+### Microscopic Human & Skin Realism Block
+```text
+Human Realism — Extremely Important:
+Preserve authentic documentary human appearance with clearly visible natural facial pores, fine facial hairs, subtle skin imperfections, natural skin tone variations, realistic under-eye texture, delicate creases around the eyes, realistic eyelashes, natural blinking, and subtle facial muscle movements. No beauty filters, no skin smoothing, no airbrushed or waxy skin, no artificial polish.
+```
+*(Add environment-specific cues as needed: `cheeks naturally flushed from the cold, tiny snowflakes on eyelashes, visible breath vapor` OR `subtle perspiration under warm practical and stage lights`.)*
+
+### Audio — Absolutely No Dialogue Block (Default)
+```text
+Audio — Absolutely No Dialogue:
+No dialogue, no speaking, no narration, no voice-over, no singing, no whispered words, no intelligible speech. All characters remain completely silent throughout the video.
+Only natural environmental sounds:
+- [Concrete ambient sound 1, e.g., footsteps on backstage flooring]
+- [Concrete ambient sound 2, e.g., clothing and fabric movement]
+- [Concrete ambient sound 3, e.g., soft hands patting shoulders / high-five contact]
+- [Concrete ambient sound 4, e.g., distant audience cheering gradually growing louder]
+- [Concrete ambient sound 5, e.g., natural hall/outdoor reverberation and room ambience]
+No background music, no artificial dramatic soundtrack, no synthetic sound effects, no character voices.
+```
+
+### One-by-One Sequential Interaction Control Block
+```text
+CRITICAL INTERACTION RULE:
+Only ONE person approaches and interacts with the subject at any given moment.
+Each interaction must finish completely—with that person moving completely away—before the next person appears.
+Maintain clear intervals between people. Never allow multiple people to approach simultaneously, surround the subject, crowd the frame, block the subject, or touch the subject at the same time.
+The subject never stops moving forward, responding only with small smiles and brief nods.
+All interactions must feel spontaneous, natural, and unscripted—no staged greeting lines, no synchronized gestures.
+```
+**Compact control keywords**: `One person at a time, sequential interactions, clear intervals, natural walking pace, no simultaneous approaches.`
+
+### Ordinary-to-Headliner Presence Contrast Block
+```text
+Visual Contrast — Extremely Important:
+Before crossing the threshold: ordinary relaxed walking, dropped shoulders, natural arm swing, unhurried pace, casual understated expression, zero model walking or posing.
+Immediately after entering the spotlight: upright posture, open shoulders, slightly lifted chin, purposeful confident stride, composed charismatic gaze, unmistakable headliner presence.
+The shift must happen immediately upon crossing the curtain—subtle, effortless, and believable rather than theatrical.
+```
+
+### 360° Multi-Tier Stadium & Light Stick Ocean Block
+```text
+An enormous world-class enclosed stadium arena featuring multiple stacked tiers of curved seating wrapping continuously around the venue in a 360-degree configuration. Every seating level—from the immediate audience barriers to the highest upper decks—is densely packed with tens of thousands of spectators. Countless glowing LED light sticks form an endless shimmering ocean of blue, purple, pink, and white lights. An expansive central performance platform connects to long elevated runways with reflective black flooring, subtle illuminated runway edges, giant LED screens, massive overhead lighting rigs, and sweeping spotlights.
+```
+
+### Negative Prompt Bank
+- **Universal Documentary Core**:
+  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+- **Add for East Asian / Chinese / Korean Subject**:
+  `Western facial features, Caucasian appearance, mismatched ethnicity.`
+- **Add for One-by-One Corridor Interactions**:
+  `Simultaneous approaches, groups surrounding the performer, crowding, people blocking the main character, synchronized shoulder pats, staged greeting lines, robotic interactions, distorted hands.`
+- **Add for Massive 360° Stadium**:
+  `Small indoor venue, sparse spectators, empty upper seating sections, missing upper tiers, flat or shallow stage layout, duplicated audience members, frozen crowd, artificial light sticks, unrealistic stadium proportions, excessive CGI.`
+- **Add for Sci-Fi / Space Reveal**:
+  `Video game graphics, unrealistic Earth, distorted satellite, incorrect planetary proportions, excessive lens flare, inconsistent room layout, early sci-fi foreshadowing.`
+
+---
+
+## 2. Four Core Documentary Archetypes
+
+### Archetype 1: Outdoor Nature Documentary (BBC Earth / National Geographic)
+- **Reference Case**: Young East Asian woman climbing a steep snowy mountain peak, reaching the summit, intimate cold-weathered close-up (flushed cheeks, snow on eyelashes, breath vapor), turning to hold ~2s direct eye contact with the lens without a forced smile, then turning back toward the peaks as the camera pulls into a vast wide shot.
+- **Pacing**: Wide establishing climb → handheld rear/side follow → intimate side-profile close-up → summit pause → 2-second direct eye-contact hold → look away → slow wide pullback.
+- **Soundscape**: High-altitude wind, boots crunching in deep snow, quiet breathing.
+
+### Archetype 2: Everyday Slice-of-Life Documentary ("普通人的生活切片")
+- **Reference Case**: Quiet Morning Commute — young Asian woman leaving her apartment, walking a quiet street, descending into the subway, standing by the train window as passing city reflections glide over her face, briefly noticing the lens with subtle curiosity, then looking back outside and stepping into morning sunlight.
+- **Recommended Shooting Rhythm**: 5–8s documentary beats alternating wide urban/domestic environments with candid close-ups.
+- **Topic Inspiration Bank (12 Grounded Concepts)**:
+  1. 一个人的早晨 (Waking up, curtains, boiling water, breakfast)
+  2. 雨天去便利店 (Umbrella walk, hot coffee, watching rain by the glass window)
+  3. 下班后的晚餐 (Changing clothes, washing/chopping vegetables, frying egg, rising kitchen steam)
+  4. 咖啡馆里的下午 (Reading alone, turning pages, watching passersby)
+  5. 周末洗衣日 (Laundry, hanging clothes, sunlight across fabric and face)
+  6. 骑车穿过街区 (Morning bike ride for breakfast past alleys and flower shops)
+  7. 普通人的买菜日常 (Picking produce, checking prices, bagging groceries)
+  8. 傍晚阳台 (Watering plants, gathering laundry, pausing at sunset)
+  9. 城市通勤 (Subway daydreaming, window reflections, morning rush)
+  10. 深夜便利店 (Late-night milk & bread run under streetlights and cooler glow)
+  11. 海边散步 (Barefoot on sand, picking shells, ocean waves, quiet look back)
+  12. 和奶奶做一顿饭 (Making dumplings together in a warm lived-in kitchen)
+- **Series Umbrellas**: 《普通的一天》 / 《城市里的她》 / 《没有发生什么的一天》.
+
+### Archetype 3: Mundane-to-Sublime Visual Contrast (Sci-Fi Realism)
+- **Reference Case**: *The World Beyond the Door* (15s) — `0–4s` ordinary lived-in Chinese apartment bedroom waking up → `4–7s` putting on slippers, handheld follow to bedroom door, turning handle as faint blue light leaks in → `7–11s` opening the door directly onto outer space with an immense blue Earth and a realistic Chinese satellite drifting in orbit → `11–15s` over-the-shoulder silent awe illuminated by blue planetary light, slow push-in framing tiny ordinary bedroom against infinite space.
+- **Director's Key**: Keep `0–7s` relentlessly mundane and documentary-real; zero sci-fi cues before the door opens.
+
+### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert)
+- **Part 1 — The Ordinary Walk (10s)**:
+  - `0–2s`: Dim backstage corridor; realistic close-up (pores, subtle imperfections); casual, ordinary walk with relaxed shoulders.
+  - `2–8s`: Backward handheld tracking; sequential one-by-one encouragement (male dancer shoulder pat → pause → female performer reassuring pat → pause → crew member double pat → pause → dancer quick high-five) with `CRITICAL INTERACTION RULE`; she keeps walking with small smiles/nods.
+  - `8–10s`: Corridor darkens; bright stage lights spill through black curtains; distant cheering swells; rear follow ending right before she crosses the curtain (do not reveal stadium yet).
+- **Part 2 — The Transformation (10s)**:
+  - `0–2s`: Seamless continuation crossing the black curtain into the 360° multi-tier stadium packed with shimmering LED light sticks.
+  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful stride, composed gaze) backed by the `Visual Contrast` block.
+  - `6–8s`: Backward tracking along extended central runway → brief intimate close-up (pores, subtle sweat, stage light reflections in eyes).
+  - `8–10s`: Stops at center runway, calm self-assured scan across crowd, smooth circular orbit pulling into an ultra-wide shot.
+- **Optional Part 3 — After the Spotlight**: Leaving stage → backstage fluorescent corridor → wiping sweat → quiet dressing room mirror reflection while distant cheering fades.
+
+#### Standard Series Continuity & Handoff Table
+| 衔接项 | Part 1（后台出场 0–10s） | Part 2（万人登台 10–20s） |
+| :--- | :--- | :--- |
+| 人物 | 同一韩国年轻女艺人（面部特征锁定） | 完全一致（身份、五官、发型、妆容锁定） |
+| 服装 | 简约写实韩式舞台服 | 完全一致（严禁换装） |
+| 气场状态 | 普通人平常走路、松弛低调 | 跨过幕布瞬间切换为挺拔自信的巨星气场 |
+| 镜头运动 | 后台前方倒退跟拍 → 结尾切至背后跟拍 | 延续背后跟拍穿过幕布 → 前方倒退 → 360°环绕拉远 |
+| 衔接帧 | 背对镜头即将跨过黑色幕布（不提前露体育场） | 延续同一跨步动作穿过黑色幕布，瞬间揭示体育场 |
