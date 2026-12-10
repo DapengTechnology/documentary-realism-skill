@@ -50,12 +50,22 @@ The target area on the [chalkboard/whiteboard/notebook page] is completely blank
 ```
 **Compact control keywords**: `Blank surface before tip contact, strokes appear strictly behind moving tip, uneven hurried human handwriting, no pre-written text or printed font.`
 
-### Firearms & Strict Right-Side Ejection Lock Block
+### Firearms, Heavy Weapon Catcher & Aim-Impact Alignment Blocks
+**For single-shot rifles / pistols (strict right-side ejection):**
 ```text
 Ballistics & Strict Right-Side Ejection Lock — Extremely Important:
 The firearm's ejection port sits strictly on the RIGHT side of the receiver (or top-right of the pistol slide). On each individual shot, exactly ONE small empty spent brass shell casing ejects strictly outward to the RIGHT edge of the frame (2 to 4 o'clock direction)—NEVER flying toward the left side of the screen, NEVER spraying casings across both left and right sides. Fired bullets travel supersonically and are completely INVISIBLE in flight; NEVER render whole brass cartridges or visible shell casings exiting forward from the muzzle. Only a tiny brief wisp of pale grey propellant smoke exits forward from the barrel tip—zero giant cartoonish orange fireballs, zero video-game HUD or crosshair.
 ```
-**Compact control keywords**: `Single empty brass casing ejecting strictly to the right only, clear left frame, invisible supersonic bullets, no whole cartridges exiting muzzle, raw optical lens with zero HUD.`
+
+**For mounted heavy / rapid-fire weapons (e.g., helicopter M134 minigun — zero loose brass + active swivel + 1:1 impact alignment):**
+```text
+Heavy Weapon Tracking, Enclosed Catcher & Aim-Impact Lock — Extremely Important:
+- Active physical gun tracking: The gunner's gloved hands visibly push and pull the grips to smoothly swivel and pan the mounted barrels across the target (NEVER frozen rigidly in one static angle).
+- Strict 1:1 barrel-to-impact alignment: Impact dust and debris erupt EXCLUSIVELY at the single exact spot where the barrels point along a straight line of fire—moving in synchronized lockstep as the barrels swivel. Use subtle, realistic 1-in-5 faint daylight tracer streaks (NOT thick sci-fi laser beams) strictly connecting the muzzle tip directly to the moving impact spot.
+- Enclosed brass catcher (zero loose casings): The weapon uses a fully enclosed olive-drab canvas catcher bag and sealed chute beneath the receiver so ZERO loose brass casings or metal links fly or fall visibly anywhere in the frame.
+- Clear foreground audio hierarchy: Keep the gunfire crisp, loud, sharp, and front-and-center in the mix, with helicopter rotors and slipstream wind controlled clearly lower in the background (no harsh microphone wind clipping).
+```
+**Compact control keywords**: `Enclosed brass-catcher bag with zero loose casings, active physical barrel swivel, strict 1:1 barrel-to-impact alignment, crystal-clear foreground gunfire mix, raw optical lens with zero HUD.`
 
 ### One-by-One Sequential Interaction Control Block
 ```text
@@ -95,7 +105,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 - **Add for Chalkboard / Notebook Handwriting Scenes**:
   `Printed font, computer typography, overly neat textbook handwriting, perfectly aligned digital text, text appearing before the chalk tip touches the board, pre-written text being traced over, premature letters popping in ahead of the hand, floating text overlay.`
 - **Add for Tactical / Firearms & NVG Scenes**:
-  `Shell casings flying to the left, casings spraying across both left and right sides, excessive brass confetti shower, whole brass cartridges flying out of the muzzle, bullets turning into shell casings, visible brass shells exiting the barrel, giant cartoonish orange muzzle fireballs, video game HUD, crosshair, ammo counter, minimap, flat cartoonish neon-green filter, Call of Duty aesthetics.`
+  `Shell casings flying to the left, casings spraying across both left and right sides, loose flying shell casings, falling brass shells, excessive brass confetti shower, brass rain, whole brass cartridges flying out of the muzzle, bullets turning into shell casings, visible brass shells exiting the barrel, static frozen gun barrel locked in one direction, misaligned dust impacts, dust erupting far away from where the barrel is pointing, giant cartoonish orange muzzle fireballs, glowing thick sci-fi laser beams, video game HUD, crosshair, ammo counter, minimap, flat cartoonish neon-green filter, Call of Duty aesthetics, muffled gunfire, gunfire drowned out by wind noise, distorted microphone wind clipping, muddy audio mix.`
 
 ---
 
