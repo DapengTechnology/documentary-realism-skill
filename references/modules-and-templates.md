@@ -30,9 +30,9 @@ No background music, no artificial dramatic soundtrack, no synthetic sound effec
 ```text
 Movement & Spatial Continuity Lock — Extremely Important:
 Fix the spatial geography clearly: [e.g., strictly ahead lies Landmark A (open athletic field); strictly behind lies Landmark B (shaded brick walkway); to the right lies Landmark C (storefront/classroom building)]. Each landmark exists in only one fixed direction—never let the forward scene duplicate or reappear behind the subjects.
-Maintain one consistent, unwavering walking direction throughout all 10 seconds ([e.g., walking steadily straight forward toward the backward-tracking camera / steadily straight forward away from the rear-following camera]). Lock ONE consistent camera orientation and 180-degree side for the entire 10s clip—NEVER swing from front-facing to rear-following (or vice versa) mid-clip, which causes subjects to abruptly spin around or reverse direction. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.] [For boarding/entering through a doorway: strictly one-way entry—once inside the new space, remain permanently inside; never step back out, retreat back down, or bounce backward across the threshold.]
+Maintain one consistent, unwavering walking direction throughout all 10 seconds—preferring a **side-angle or three-quarter side parallel tracking shot** moving steadily alongside the subject (e.g., `steadily from left to right across the frame` or `steadily from right to left across the frame`). Lock ONE consistent camera side and orientation for the entire 10s clip—NEVER cross the 180-degree axis and NEVER swing from front-facing to rear-following (or vice versa) mid-clip, which causes subjects to abruptly spin around or reverse direction. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.] [For boarding/entering through a doorway: strictly one-way entry—once inside the new space, remain permanently inside; never step back out, retreat back down, or bounce backward across the threshold.]
 ```
-**Compact control keywords**: `Fixed spatial geography, distinct front-vs-back landmarks, consistent walking direction, locked 180-degree camera axis, fixed left-right positioning, strictly one-way entry with no bounce-back.`
+**Compact control keywords**: `Preferred side-angle / three-quarter side parallel tracking, fixed spatial geography, distinct front-vs-back landmarks, consistent left-to-right walking direction, locked 180-degree camera axis, strictly one-way entry with no bounce-back.`
 
 ### Single-Instance Character Lock Block (Zero Cloning)
 ```text
@@ -67,15 +67,16 @@ Heavy Weapon Tracking, Enclosed Catcher & Aim-Impact Lock — Extremely Importan
 ```
 **Compact control keywords**: `Enclosed brass-catcher bag with zero loose casings, active physical barrel swivel, strict 1:1 barrel-to-impact alignment, crystal-clear foreground gunfire mix, raw optical lens with zero HUD.`
 
-### One-by-One Oncoming Sequential Interaction Control Block (*Chernobyl*-Style Corridor Send-Off)
+### One-by-One Oncoming Sequential Interaction Control Block (*Chernobyl*-Style Corridor Send-Off — Side-Angle Tracking)
 ```text
 CRITICAL INTERACTION RULE:
-All encouraging staff members are positioned AHEAD along the protagonist's forward path and enter strictly ONE AT A TIME from the foreground left or foreground right edge ahead of her (NEVER approaching from behind).
-As the protagonist walks continuously straight forward toward the backward-tracking camera, each oncoming person interacts individually with quiet, grounded, solemn-yet-warm solidarity (restrained Chernobyl-style corridor send-off gravity—either quiet steady respectful applause or a single firm, weighty reassuring pat on her shoulder as they pass), then immediately passes completely behind her into the background corridor and exits frame before the next single person appears.
+Filmed from a steady side-angle / three-quarter side parallel tracking camera as the protagonist walks continuously straight forward from LEFT TO RIGHT across the frame.
+All encouraging staff members are positioned AHEAD along her forward path and enter strictly ONE AT A TIME from the RIGHT (forward) edge of the frame ahead of her (NEVER approaching from behind on the left).
+Each oncoming person interacts individually with quiet, grounded, solemn-yet-warm solidarity (restrained Chernobyl-style corridor send-off gravity—either quiet steady respectful applause or a single firm, weighty reassuring pat on her shoulder as they meet and pass), then immediately passes cleanly behind her and exits completely out the LEFT (trailing) edge of the frame before the next single person appears from the right.
 Maintain a clear, quiet, uncrowded interval between each person. Never allow multiple people to approach simultaneously, surround her, crowd the frame, block her path, or touch her at the same time.
-The protagonist NEVER stops, hesitates, turns around, or changes walking direction—continuing straight forward with only quiet nods, brief grounded eye contact, or a faint restrained smile. Zero bubbly cheerleading, zero staged greeting lines, zero synchronized gestures.
+The protagonist NEVER stops, hesitates, turns around, or changes walking direction—continuing steadily left-to-right with only quiet nods, brief grounded eye contact, or a faint restrained smile. Zero bubbly cheerleading, zero staged greeting lines, zero synchronized gestures.
 ```
-**Compact control keywords**: `One oncoming person at a time from ahead, solemn Chernobyl-style quiet applause and firm shoulder pats, pass completely behind into background, clear quiet intervals, unwavering straight-forward walk with zero direction reversal.`
+**Compact control keywords**: `Side-angle parallel tracking, steady left-to-right forward walk, one oncoming person at a time entering from right (ahead), solemn Chernobyl-style quiet applause and firm shoulder pats, exit cleanly out left (behind), zero direction reversal.`
 
 ### Ordinary-to-Headliner Presence Contrast Block
 ```text
@@ -137,26 +138,26 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 - **Reference Case**: *The World Beyond the Door* (2×10s) — **Part 1 (0–10s)**: `0–4s` ordinary lived-in Chinese apartment bedroom waking up → `4–8s` putting on slippers, handheld follow to bedroom door → `8–10s` hand gripping and turning the handle as faint blue light leaks through the crack (do not reveal space yet). **Part 2 (0–10s)**: `0–5s` seamlessly opening the door directly onto outer space with an immense blue Earth and a realistic Chinese satellite drifting in orbit → `5–10s` over-the-shoulder silent awe illuminated by blue planetary light, slow push-in framing tiny ordinary bedroom against infinite space.
 - **Director's Key**: Keep `0–7s` relentlessly mundane and documentary-real; zero sci-fi cues before the door opens.
 
-### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert)
+### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert — Side-Angle Tracking)
 - **Part 1 — The Ordinary Walk & *Chernobyl*-Style Corridor Send-Off (10s)**:
-  - **Camera locked strictly front backward-tracking for all 0–10s** (NEVER flipping from front to rear mid-clip, preventing any sudden 180° turn-around).
-  - `0–2s`: Bright, well-lit utilitarian fluorescent backstage corridor (clearly illuminating the face so fine facial pores and crisp unretouched skin texture are sharply visible with zero beauty filter); casual, ordinary straight-forward walk toward the camera with relaxed shoulders.
-  - `2–8s`: Unbroken backward handheld tracking as she walks continuously straight forward; oncoming staff positioned **ahead** enter strictly **one by one** from foreground left/right with quiet, solemn *Chernobyl*-style camaraderie (first person ahead clapping quietly and respectfully as she passes → clears behind into background → clear quiet interval → second oncoming crew member giving a firm, weighty reassuring shoulder pat and silent nod → clears behind → third oncoming staff member clapping quietly with solemn warmth as she passes). Backed by `CRITICAL INTERACTION RULE`.
-  - `8–10s`: Still walking continuously straight forward toward the backward-tracking camera as bright stage spotlight beams spill from strictly ahead across her face and jacket while muffled arena cheering swells louder—ending right before she pushes through the black stage curtain (zero turn-around, zero stadium reveal yet).
+  - **Camera locked strictly in side-angle / three-quarter side parallel tracking for all 0–10s** (walking alongside her as she moves continuously left-to-right across the frame; NEVER crossing the 180° axis or flipping front-to-rear mid-clip).
+  - `0–2s`: Bright, well-lit utilitarian fluorescent backstage corridor; razor-sharp side-profile / three-quarter side close-up resolving fine facial pores and crisp unretouched skin texture with zero beauty filter; casual, ordinary left-to-right walk with relaxed shoulders.
+  - `2–8.5s`: Unbroken side-angle parallel tracking as she walks continuously left-to-right; oncoming staff positioned **ahead** enter strictly **one by one** from the **right (forward) edge** with quiet, solemn *Chernobyl*-style camaraderie (first person ahead clapping quietly and respectfully → passes out the left edge → clear quiet interval → second oncoming crew member giving a firm, weighty reassuring shoulder pat and silent nod → exits left → third oncoming staff member clapping quietly with solemn warmth → exits left). Backed by `CRITICAL INTERACTION RULE`.
+  - `8.5–10s`: Continuing steadily left-to-right in the exact same side-angle tracking shot as bright stadium spotlight shafts spill from strictly ahead (right) across her profile and jacket while muffled arena cheering swells louder—ending right as she reaches the heavy black stage curtain on the right edge (zero turn-around, zero stadium reveal yet).
 - **Part 2 — Crossing the Curtain & The Transformation (10s)**:
-  - **Camera locked strictly front backward-tracking on the stage side for all 0–10s** (matching the exact forward walking vector of Part 1 with zero front-to-back camera flip).
-  - `0–2s`: Seamless continuation as she pushes cleanly straight forward out through the heavy matte-black curtain **toward the camera** onto the vast open stage; behind and around her erupts the enormous 360° multi-tier enclosed stadium packed with tens of thousands of spectators and an endless shimmering ocean of LED light sticks.
-  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful stride straight forward along the reflective central runway) backed by the `Visual Contrast` block.
-  - `6–8s`: Smooth backward-tracking razor-sharp close-up along the runway (clearly visible fine facial pores, crisp skin texture, zero beauty filter, subtle glistening perspiration, stage light reflections in eyes).
-  - `8–10s`: She comes to a calm, grounded stop near the center runway, firmly settled onstage as the camera pulls smoothly wider in front of her, framing her lone poised figure against the towering 360° stadium light-stick ocean.
-- **Optional Part 3 — After the Spotlight**: Leaving stage → bright utilitarian backstage fluorescent corridor → wiping sweat → quiet dressing room mirror reflection while distant cheering fades.
+  - **Camera locked strictly on the same side-angle / three-quarter side parallel tracking axis for all 0–10s** (continuing her exact left-to-right screen direction across the curtain onto the stage with zero axis jump or front-to-back flip).
+  - `0–2s`: Seamless side-angle continuation as she pushes cleanly left-to-right through the heavy matte-black curtain onto the vast open stage; across the background and wrapping 360° around the arena erupts the enormous multi-tier enclosed stadium packed with tens of thousands of spectators and an endless shimmering ocean of LED light sticks.
+  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful left-to-right headliner stride along the reflective central runway) backed by the `Visual Contrast` block.
+  - `6–8s`: Smooth side-angle / three-quarter side parallel close-up gliding alongside her along the runway (grazing stage spotlights revealing clearly visible fine facial pores, crisp skin texture, zero beauty filter, subtle glistening perspiration, sharp arena light reflections in eyes).
+  - `8–10s`: She comes to a calm, grounded stop near the center runway, firmly settled onstage as the side-angle camera pulls smoothly wider along the same axis, framing her lone poised profile/three-quarter figure against the towering 360° stadium light-stick ocean.
+- **Optional Part 3 — After the Spotlight**: Leaving stage → bright utilitarian backstage fluorescent corridor (side-angle tracking) → wiping sweat → quiet dressing room mirror reflection while distant cheering fades.
 
 #### Standard Series Continuity & Handoff Table
-| 衔接项 | Part 1（后台迎面送行 0–10s） | Part 2（万人登台 0–10s） |
+| 衔接项 | Part 1（后台侧机位迎面送行 0–10s） | Part 2（侧机位穿幕万人登台 0–10s） |
 | :--- | :--- | :--- |
 | 人物 | 同一韩国年轻女艺人（面部特征、细致毛孔与无美颜真实肤质锁定） | 完全一致（身份、五官、发型、妆容与细致毛孔严格锁定） |
 | 服装 | 简约写实韩式舞台服 | 完全一致（严禁换装） |
 | 气场状态 | 普通人平常走路、松弛低调、沉静克制 | 跨过黑幕瞬间切换为挺拔自信的巨星气场 |
-| 行进方向与镜头锁 | 全程 10s 锁定**前方倒退跟拍**，主角持续直线朝镜头向前走（严禁段内从前切到后引发突然转身） | 全程 10s 延续**舞台侧前方倒退跟拍**，主角持续直线穿过黑幕走上延伸台（零掉头、零回弹） |
-| 互动机制 | 前方迎面而来/通道前侧的工作人员**逐个**以《切尔诺贝利》式庄重鼓掌或沉稳拍肩致意，擦肩后退入身后背景 | 单人登台零分身、严禁复制同脸人物 |
-| 衔接帧 | 直线前行逼近前方黑幕、舞台光束打亮面部（不提前露体育场） | 承接同一向前跨步从黑幕直穿而出踏上延伸台，360° 体育场灯海瞬间展开 |
+| 行进方向与侧机位锁 | 全程 10s 锁定**侧机位/侧前方平行跟拍**，主角持续从左向右直线前行（严禁越轴或段内前切后） | 全程 10s 延续**同侧侧机位平行跟拍**，主角保持从左向右单向穿幕走上延伸台（零掉头、零回弹） |
+| 互动机制 | 前方（画面右侧）迎面而来的工作人员**逐个**以《切尔诺贝利》式庄重鼓掌或沉稳拍肩致意，擦肩后从画面左侧退离 | 单人登台零分身、严禁复制同脸人物 |
+| 衔接帧 | 从左向右逼近画面右侧黑色幕布、舞台强光从右侧打亮侧脸（不提前露体育场） | 承接同一从左向右跨步掀开黑幕走出，360° 万人体育场灯海瞬间展开 |
