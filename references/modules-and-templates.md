@@ -26,11 +26,17 @@ Only natural environmental sounds:
 No background music, no artificial dramatic soundtrack, no synthetic sound effects, no character voices.
 ```
 
-### Movement Direction, Spatial Geography & Camera Axis Lock Block (Pure Positive — Zero Motion Prohibitions)
+### Movement Direction, Spatial Geography & Front-Three-Quarter Side Camera Block (Pure Positive — Zero Motion Prohibitions)
 ```text
-Steady side-angle / three-quarter side parallel tracking shot moving smoothly alongside the subject as they walk continuously straight ahead from left to right along a consistent, unbroken [street/corridor/trail]. Fixed spatial geography: [Landmark A] stays ahead to the right, [Landmark B] stretches continuously behind to the left, and [Landmark C] glides smoothly past in the background. [For pairs: Person A walks steadily on the near side and Person B stays steadily beside them on the far side throughout.] [For doorway/curtain entry: crosses cleanly forward into the new interior and remains calmly settled inside through the final seconds.]
+Steady front-three-quarter side handheld tracking shot (~45-degree front-side angle, natural heel-to-toe walking micro-sway) gliding smoothly ahead and slightly to one side of the subject as they walk continuously straight forward along a consistent, unbroken [street/corridor/trail]. Fixed spatial geography: [Landmark A] stays ahead along their path, [Landmark B] stretches continuously behind them, and [Landmark C] glides smoothly past along the side. [For pairs: Person A walks steadily on the near side and Person B stays steadily beside them on the far side throughout.] [For doorway/curtain entry: crosses cleanly forward into the new interior and remains calmly settled inside through the final seconds.]
 ```
-**Compact control keywords**: `Preferred side-angle parallel tracking, continuous left-to-right forward walk, consistent unbroken scenery, fixed camera side, calmly settled inside after entry (ZERO negative motion verbs like turning/reversing/U-turn/stepping back).`
+**Compact control keywords**: `Preferred front-three-quarter side tracking (~45° front-side, NOT flat 90° profile), natural heel-to-toe micro-sway, continuous forward walk, consistent unbroken scenery, fixed camera side (ZERO negative motion verbs).`
+
+### Physical Lighting, Atmospheric Media & Weathered Material Realism Block (Cinema-Grade Documentary Texture)
+```text
+Directional physical lighting with authentic shadow falloff ([e.g., low-angle raking sun cutting through faint haze / cool blue-hour shadows broken by warm amber streetlamp pools]), subtle atmospheric media ([floating backlit dust motes / damp asphalt reflections / dew-edged leaves]), weathered matte lived-in surface textures ([scuffed gray concrete, weathered peeling brick, slightly rumpled faded matte cotton, worn sneakers]), natural highlight roll-off, fine organic 35mm sensor grain, and muted desaturated natural documentary color grading.
+```
+**Compact control keywords**: `Directional raking/practical light contrast, deep realistic shadows, floating dust/mist/wet reflections, weathered matte textures, natural highlight roll-off, fine sensor grain, muted desaturated documentary color.`
 
 ### Single-Instance Character Lock Block (Zero Cloning)
 ```text
@@ -65,16 +71,15 @@ Heavy Weapon Tracking, Enclosed Catcher & Aim-Impact Lock — Extremely Importan
 ```
 **Compact control keywords**: `Enclosed brass-catcher bag with zero loose casings, active physical barrel swivel, strict 1:1 barrel-to-impact alignment, crystal-clear foreground gunfire mix, raw optical lens with zero HUD.`
 
-### One-by-One Oncoming Sequential Interaction Control Block (*Chernobyl*-Style Corridor Send-Off — Side-Angle Tracking)
+### One-by-One Oncoming Sequential Interaction Control Block (*Chernobyl*-Style Corridor Send-Off — Front-Three-Quarter Side Tracking)
 ```text
 CRITICAL INTERACTION RULE:
-Filmed from a steady side-angle / three-quarter side parallel tracking camera as the protagonist walks continuously straight forward from LEFT TO RIGHT across the frame.
-All encouraging staff members are positioned AHEAD along her forward path and enter strictly ONE AT A TIME from the RIGHT (forward) edge of the frame ahead of her (NEVER approaching from behind on the left).
-Each oncoming person interacts individually with quiet, grounded, solemn-yet-warm solidarity (restrained Chernobyl-style corridor send-off gravity—either quiet steady respectful applause or a single firm, weighty reassuring pat on her shoulder as they meet and pass), then immediately passes cleanly behind her and exits completely out the LEFT (trailing) edge of the frame before the next single person appears from the right.
-Maintain a clear, quiet, uncrowded interval between each person. Never allow multiple people to approach simultaneously, surround her, crowd the frame, block her path, or touch her at the same time.
-The protagonist NEVER stops, hesitates, turns around, or changes walking direction—continuing steadily left-to-right with only quiet nods, brief grounded eye contact, or a faint restrained smile. Zero bubbly cheerleading, zero staged greeting lines, zero synchronized gestures.
+Filmed from a steady front-three-quarter side handheld tracking camera (~45-degree front-side angle, NOT a flat 90-degree side profile) as the protagonist walks continuously straight forward down the corridor.
+All encouraging staff members are positioned AHEAD along her forward path and enter strictly ONE AT A TIME from the forward foreground edge ahead of her.
+Each oncoming person interacts individually with quiet, grounded, solemn-yet-warm solidarity (restrained Chernobyl-style corridor send-off gravity—either quiet steady respectful applause or a single firm, weighty reassuring pat on her shoulder as they meet and pass), then passes smoothly behind her into the trailing corridor background before the next single person appears.
+Maintain a clear, quiet, uncrowded interval between each person. The protagonist keeps walking steadily forward with only quiet nods, brief grounded eye contact, or a faint restrained smile.
 ```
-**Compact control keywords**: `Side-angle parallel tracking, steady left-to-right forward walk, one oncoming person at a time entering from right (ahead), solemn Chernobyl-style quiet applause and firm shoulder pats, exit cleanly out left (behind).`
+**Compact control keywords**: `Front-three-quarter side tracking (~45°), steady forward walk, one oncoming person at a time entering from ahead, solemn Chernobyl-style quiet applause and firm shoulder pats, clear quiet intervals.`
 
 ### Ordinary-to-Headliner Presence Contrast Block
 ```text
@@ -91,7 +96,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Negative Prompt Bank (Static Artifacts Only — NEVER Put Motion Verbs Like Turning/Reversing/Stepping Back!)
 - **Universal Documentary Core (Compact Static-Only)**:
-  `Beauty filter, retouched skin, skin smoothing, plastic skin, airbrushed skin, waxy faces, poreless skin, missing pores, heavy acne, severe breakouts, dense pimples, acne scars, CGI faces, duplicated protagonist, cloned person, identical twin, doppelganger, cloned faces, facial distortion, commercial advertising style, music video aesthetics, oversaturated colors, excessive slow motion, dialogue, speaking, narration, singing, background music, subtitles, watermarks.`
+  `Beauty filter, retouched skin, skin smoothing, plastic skin, airbrushed skin, waxy faces, poreless skin, missing pores, heavy acne, severe breakouts, dense pimples, acne scars, CGI faces, duplicated protagonist, cloned person, identical twin, doppelganger, cloned faces, facial distortion, flat lighting, oversaturated HDR, commercial advertising style, music video aesthetics, excessive slow motion, dialogue, speaking, narration, singing, background music, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
@@ -136,18 +141,18 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 - **Reference Case**: *The World Beyond the Door* (2×10s) — **Part 1 (0–10s)**: `0–4s` ordinary lived-in Chinese apartment bedroom waking up → `4–8s` putting on slippers, handheld follow to bedroom door → `8–10s` hand gripping and turning the handle as faint blue light leaks through the crack (do not reveal space yet). **Part 2 (0–10s)**: `0–5s` seamlessly opening the door directly onto outer space with an immense blue Earth and a realistic Chinese satellite drifting in orbit → `5–10s` over-the-shoulder silent awe illuminated by blue planetary light, slow push-in framing tiny ordinary bedroom against infinite space.
 - **Director's Key**: Keep `0–7s` relentlessly mundane and documentary-real; zero sci-fi cues before the door opens.
 
-### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert — Side-Angle Tracking)
+### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert — Front-Three-Quarter Side Tracking)
 - **Part 1 — The Ordinary Walk & *Chernobyl*-Style Corridor Send-Off (10s)**:
-  - **Camera locked strictly in side-angle / three-quarter side parallel tracking for all 0–10s** (walking alongside her as she moves continuously left-to-right across the frame; NEVER crossing the 180° axis or flipping front-to-rear mid-clip).
-  - `0–2s`: Bright, well-lit utilitarian fluorescent backstage corridor; razor-sharp side-profile / three-quarter side close-up resolving fine facial pores and crisp unretouched skin texture with zero beauty filter; casual, ordinary left-to-right walk with relaxed shoulders.
-  - `2–8.5s`: Unbroken side-angle parallel tracking as she walks continuously left-to-right; oncoming staff positioned **ahead** enter strictly **one by one** from the **right (forward) edge** with quiet, solemn *Chernobyl*-style camaraderie (first person ahead clapping quietly and respectfully → passes out the left edge → clear quiet interval → second oncoming crew member giving a firm, weighty reassuring shoulder pat and silent nod → exits left → third oncoming staff member clapping quietly with solemn warmth → exits left). Backed by `CRITICAL INTERACTION RULE`.
-  - `8.5–10s`: Continuing steadily left-to-right in the exact same side-angle tracking shot as bright stadium spotlight shafts spill from strictly ahead (right) across her profile and jacket while muffled arena cheering swells louder—ending right as she reaches the heavy black stage curtain on the right edge (zero turn-around, zero stadium reveal yet).
+  - **Camera locked strictly in front-three-quarter side tracking (~45° front-side angle, NOT flat 90° profile) for all 0–10s** gliding ahead and to one side as she walks continuously straight forward.
+  - `0–2s`: Bright, well-exposed utilitarian fluorescent backstage corridor with concrete texture and overhead light falloff; crisp front-three-quarter close-up resolving both eyes, fine facial pores, and unretouched skin texture with zero beauty filter; casual, ordinary walk with relaxed shoulders.
+  - `2–8.5s`: Unbroken front-three-quarter side tracking as she walks continuously forward; oncoming staff positioned **ahead** enter strictly **one by one** from the forward foreground edge with quiet, solemn *Chernobyl*-style camaraderie (first person ahead clapping quietly and respectfully → passes behind into background → clear quiet interval → second oncoming crew member giving a firm, weighty reassuring shoulder pat and silent nod → passes behind).
+  - `8.5–10s`: Continuing steadily forward in the exact same front-three-quarter side tracking shot as intense stadium spotlight shafts spill from strictly ahead across her face and jacket while muffled arena cheering swells louder—ending right as she reaches the heavy matte-black stage curtain ahead (zero stadium reveal yet).
 - **Part 2 — Crossing the Curtain & The Transformation (10s)**:
-  - **Camera locked strictly on the same side-angle / three-quarter side parallel tracking axis for all 0–10s** (continuing her exact left-to-right screen direction across the curtain onto the stage with zero axis jump or front-to-back flip).
-  - `0–2s`: Seamless side-angle continuation as she pushes cleanly left-to-right through the heavy matte-black curtain onto the vast open stage; across the background and wrapping 360° around the arena erupts the enormous multi-tier enclosed stadium packed with tens of thousands of spectators and an endless shimmering ocean of LED light sticks.
-  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful left-to-right headliner stride along the reflective central runway) backed by the `Visual Contrast` block.
-  - `6–8s`: Smooth side-angle / three-quarter side parallel close-up gliding alongside her along the runway (grazing stage spotlights revealing clearly visible fine facial pores, crisp skin texture, zero beauty filter, subtle glistening perspiration, sharp arena light reflections in eyes).
-  - `8–10s`: She comes to a calm, grounded stop near the center runway, firmly settled onstage as the side-angle camera pulls smoothly wider along the same axis, framing her lone poised profile/three-quarter figure against the towering 360° stadium light-stick ocean.
+  - **Camera locked strictly on the same front-three-quarter side tracking axis (~45° front-side) for all 0–10s** continuing her exact forward vector out through the curtain onto the stage.
+  - `0–2s`: Seamless front-three-quarter continuation as she pushes cleanly forward through the heavy matte-black curtain onto the vast open stage; behind and wrapping 360° around the arena erupts the enormous multi-tier enclosed stadium packed with tens of thousands of spectators and an endless shimmering ocean of LED light sticks.
+  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful headliner stride forward along the reflective central runway) backed by the `Visual Contrast` block.
+  - `6–8s`: Smooth front-three-quarter side close-up gliding ahead-side along the runway (grazing stage spotlights revealing clearly visible fine facial pores, crisp skin texture, zero beauty filter, subtle glistening perspiration, sharp arena light reflections in eyes).
+  - `8–10s`: She comes to a calm, grounded stop near the center runway, firmly settled onstage as the front-three-quarter camera eases wider along the same side axis, framing her lone poised figure against the towering 360° stadium light-stick ocean.
 - **Optional Part 3 — After the Spotlight**: Leaving stage → bright utilitarian backstage fluorescent corridor (side-angle tracking) → wiping sweat → quiet dressing room mirror reflection while distant cheering fades.
 
 #### Standard Series Continuity & Handoff Table
