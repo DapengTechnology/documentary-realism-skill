@@ -28,6 +28,14 @@ Identify what the user needs and respond directly in that mode:
 
 **Hard Duration Rule (Strict 10s Only)**: Every individual generated video prompt MUST be **strictly 10 seconds** (`Duration: 10 seconds`). Never generate prompts of any other duration (no 5s, 8s, 12s, 15s, 20s, 30s, etc.). Whenever a premise, action sequence, or reveal cannot fit cleanly within 10 seconds, automatically decompose it into multiple linked **10-second** prompts (`Part 1`, `Part 2`, `Part 3`...), each with its own `0–10s` timeline, strict continuity locks, and a handoff table.
 
+**Concise High-Signal Prompt Discipline (精炼短句、防过长乱套与粉红大象)**:
+- Keep every 10s prompt **clean, natural, and concise (~150–320 words)** with short, concrete visual sentences. Never bloat a 10s prompt to 600–800 words by pasting multiple repetitive `[Core Control Blocks]` or repeating the same instruction across four sections—excess length dilutes model attention and causes subjects to rush, overlap, or drift.
+- **No "Pink Elephant" lectures in positive text**: Describe purely what **is** happening visually in plain language; avoid long `NEVER X, NEVER Y, DO NOT Z` paragraphs in the positive prompt (models often generate the exact forbidden nouns). Put exclusions into a **compact, targeted 1–2 line Negative Prompt** (~15–25 core tokens, not an 80-token wall).
+- **Top 2 AI Video Failure Priorities** (always guard cleanly & concisely without bloating):
+  1. **Direction & Scenery Stability (不能走着走着方向和风景变了)**: Lock one unwavering walking direction and consistent scenery along the path—no sudden turning around, reversing, or morphing/jumping background scenery.
+  2. **Zero Character Clones (人物不能出现复制体)**: Protagonist appears only once—never duplicated or cloned anywhere in frame.
+- **Only load specialized modules when the scene actually needs them** (e.g., handwriting, firearms, 360° stadium). Keep everyday prompts lean and focused.
+
 **Default output language**: Write the video prompt in **English** (best model adherence across Seedance, Sora, Veo, Kling, etc.) unless the user asks for Chinese or bilingual output. Wrap the prompt in a clean code block so it is ready to copy, followed by a brief 1–3 line director's note highlighting the key control points.
 
 ---
@@ -55,8 +63,8 @@ Build every full prompt in this exact order:
      - No background music, no artificial dramatic soundtrack, no synthetic SFX.
    - List 5–8 concrete, scene-specific **diegetic environmental sounds** (e.g., wind, snow crunching, breathing, rustling bedsheets, slippers on floor, door handle clicking, backstage footsteps, fabric movement, soft hand-on-shoulder pats, distant-to-roaring stadium cheering, arena reverberation).
    - **Foreground vs. Background Audio Hierarchy (High-Noise Scenes)**: When a sharp primary sound (e.g., gunfire, mechanical clicks, footsteps) coexists with loud ambience (helicopter rotors, high wind, stadium roar), explicitly rank the primary sound as **crystal-clear foreground priority** and keep wind/rotors as a **controlled, lower-volume background bed**. Never write `violent wind hammering the microphone` (which induces muddy clipping); exclude `muffled primary sound, drowned out by wind noise, distorted microphone wind clipping, muddy audio mix` in the Negative Prompt.
-5. **Negative Prompt**
-   - Always exclude AI gloss, identity drift, broken physics, wrong ethnicity (if specified), staged/robotic crowds, and unwanted audio/overlays.
+5. **Negative Prompt (Compact & High-Signal)**
+   - Keep to a crisp 1–2 line list (~15–25 targeted tokens) prioritizing the real failure modes: `turning around, reversing direction, changing or repeating background scenery, cloned person, duplicated protagonist, heavy acne, severe breakouts, beauty filter, airbrushed plastic skin, poreless skin, dialogue, speaking, narration, music` plus scene-specific exclusions.
 
 ---
 
