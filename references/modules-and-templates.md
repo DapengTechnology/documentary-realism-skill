@@ -26,13 +26,11 @@ Only natural environmental sounds:
 No background music, no artificial dramatic soundtrack, no synthetic sound effects, no character voices.
 ```
 
-### Movement Direction, Spatial Geography & Camera Axis Lock Block
+### Movement Direction, Spatial Geography & Camera Axis Lock Block (Pure Positive — Zero Motion Prohibitions)
 ```text
-Movement & Spatial Continuity Lock — Extremely Important:
-Fix the spatial geography clearly: [e.g., strictly ahead lies Landmark A (open athletic field); strictly behind lies Landmark B (shaded brick walkway); to the right lies Landmark C (storefront/classroom building)]. Each landmark exists in only one fixed direction—never let the forward scene duplicate or reappear behind the subjects.
-Maintain one consistent, unwavering walking direction throughout all 10 seconds—preferring a **side-angle or three-quarter side parallel tracking shot** moving steadily alongside the subject (e.g., `steadily from left to right across the frame` or `steadily from right to left across the frame`). Lock ONE consistent camera side and orientation for the entire 10s clip—NEVER cross the 180-degree axis and NEVER swing from front-facing to rear-following (or vice versa) mid-clip, which causes subjects to abruptly spin around or reverse direction. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.] [For boarding/entering through a doorway: strictly one-way entry—once inside the new space, remain permanently inside; never step back out, retreat back down, or bounce backward across the threshold.]
+Steady side-angle / three-quarter side parallel tracking shot moving smoothly alongside the subject as they walk continuously straight ahead from left to right along a consistent, unbroken [street/corridor/trail]. Fixed spatial geography: [Landmark A] stays ahead to the right, [Landmark B] stretches continuously behind to the left, and [Landmark C] glides smoothly past in the background. [For pairs: Person A walks steadily on the near side and Person B stays steadily beside them on the far side throughout.] [For doorway/curtain entry: crosses cleanly forward into the new interior and remains calmly settled inside through the final seconds.]
 ```
-**Compact control keywords**: `Preferred side-angle / three-quarter side parallel tracking, fixed spatial geography, distinct front-vs-back landmarks, consistent left-to-right walking direction, locked 180-degree camera axis, strictly one-way entry with no bounce-back.`
+**Compact control keywords**: `Preferred side-angle parallel tracking, continuous left-to-right forward walk, consistent unbroken scenery, fixed camera side, calmly settled inside after entry (ZERO negative motion verbs like turning/reversing/U-turn/stepping back).`
 
 ### Single-Instance Character Lock Block (Zero Cloning)
 ```text
@@ -76,7 +74,7 @@ Each oncoming person interacts individually with quiet, grounded, solemn-yet-war
 Maintain a clear, quiet, uncrowded interval between each person. Never allow multiple people to approach simultaneously, surround her, crowd the frame, block her path, or touch her at the same time.
 The protagonist NEVER stops, hesitates, turns around, or changes walking direction—continuing steadily left-to-right with only quiet nods, brief grounded eye contact, or a faint restrained smile. Zero bubbly cheerleading, zero staged greeting lines, zero synchronized gestures.
 ```
-**Compact control keywords**: `Side-angle parallel tracking, steady left-to-right forward walk, one oncoming person at a time entering from right (ahead), solemn Chernobyl-style quiet applause and firm shoulder pats, exit cleanly out left (behind), zero direction reversal.`
+**Compact control keywords**: `Side-angle parallel tracking, steady left-to-right forward walk, one oncoming person at a time entering from right (ahead), solemn Chernobyl-style quiet applause and firm shoulder pats, exit cleanly out left (behind).`
 
 ### Ordinary-to-Headliner Presence Contrast Block
 ```text
@@ -91,9 +89,9 @@ The shift must happen immediately upon crossing the curtain—subtle, effortless
 An enormous world-class enclosed stadium arena featuring multiple stacked tiers of curved seating wrapping continuously around the venue in a 360-degree configuration. Every seating level—from the immediate audience barriers to the highest upper decks—is densely packed with tens of thousands of spectators. Countless glowing LED light sticks form an endless shimmering ocean of blue, purple, pink, and white lights. An expansive central performance platform connects to long elevated runways with reflective black flooring, subtle illuminated runway edges, giant LED screens, massive overhead lighting rigs, and sweeping spotlights.
 ```
 
-### Negative Prompt Bank
-- **Universal Documentary Core**:
-  `Beauty filter, retouched skin, skin smoothing, plastic skin, airbrushed skin, waxy faces, poreless skin, missing pores, blurred pores, smoothed skin, soft-focus skin, heavy foundation masking pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, stepping back out after entering, bouncing backward out of doorway, retreating back down after boarding, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+### Negative Prompt Bank (Static Artifacts Only — NEVER Put Motion Verbs Like Turning/Reversing/Stepping Back!)
+- **Universal Documentary Core (Compact Static-Only)**:
+  `Beauty filter, retouched skin, skin smoothing, plastic skin, airbrushed skin, waxy faces, poreless skin, missing pores, heavy acne, severe breakouts, dense pimples, acne scars, CGI faces, duplicated protagonist, cloned person, identical twin, doppelganger, cloned faces, facial distortion, commercial advertising style, music video aesthetics, oversaturated colors, excessive slow motion, dialogue, speaking, narration, singing, background music, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
