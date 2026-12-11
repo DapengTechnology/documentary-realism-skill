@@ -8,10 +8,10 @@ Use these modular blocks and blueprints when composing or revising documentary r
 
 ### Microscopic Human & Skin Realism Block
 ```text
-Human Realism — Extremely Important:
-Preserve authentic documentary human appearance with clean, healthy natural skin texture, fine visible facial pores, delicate fine facial hairs, natural skin tone variations, realistic under-eye texture, subtle creases around the eyes, realistic eyelashes, natural blinking, and subtle facial muscle movements. Naturally clear complexion without acne or blemishes; no beauty filters, no skin smoothing, no airbrushed or waxy skin, no artificial polish.
+Human Realism & Pore-Level Skin Detail — Extremely Important:
+Render a completely unretouched, raw 4K optical documentary human face with strictly zero beauty filter: fine facial pores clearly visible across the cheeks, nose, and forehead, crisp high-definition natural skin texture, distinct real skin micro-grain, delicate fine facial vellus hairs (peach fuzz), subtle natural skin tone variations, realistic fine under-eye texture, delicate creases around the eyes, realistic eyelashes, natural blinking, natural subtle skin sheen, and tiny involuntary facial muscle movements. Zero beauty filters, zero retouching, zero skin smoothing, zero poreless/blurred/airbrushed/waxy/plastic skin, zero heavy foundation masking real facial pores.
 ```
-*(Add environment-specific cues as needed: `cheeks naturally flushed from the cold, tiny snowflakes on eyelashes, visible breath vapor` OR `subtle perspiration under warm practical and stage lights`.)*
+*(Add environment-specific cues as needed: `cheeks naturally flushed from the cold, tiny snowflakes on eyelashes, visible breath vapor` OR `subtle glistening natural perspiration under bright practical and stage lights`.)*
 
 ### Audio — Absolutely No Dialogue Block (Default)
 ```text
@@ -30,7 +30,7 @@ No background music, no artificial dramatic soundtrack, no synthetic sound effec
 ```text
 Movement & Spatial Continuity Lock — Extremely Important:
 Fix the spatial geography clearly: [e.g., strictly ahead lies Landmark A (open athletic field); strictly behind lies Landmark B (shaded brick walkway); to the right lies Landmark C (storefront/classroom building)]. Each landmark exists in only one fixed direction—never let the forward scene duplicate or reappear behind the subjects.
-Maintain one consistent walking direction throughout the clip ([e.g., walking steadily straight forward away from the camera / steadily toward the backward-tracking camera / steadily from left to right across the frame]). Keep the camera strictly on one consistent side of the 180-degree axis without crossing over. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.] [For boarding/entering through a doorway: strictly one-way entry—once inside the new space, remain permanently inside; never step back out, retreat back down, or bounce backward across the threshold.]
+Maintain one consistent, unwavering walking direction throughout all 10 seconds ([e.g., walking steadily straight forward toward the backward-tracking camera / steadily straight forward away from the rear-following camera]). Lock ONE consistent camera orientation and 180-degree side for the entire 10s clip—NEVER swing from front-facing to rear-following (or vice versa) mid-clip, which causes subjects to abruptly spin around or reverse direction. [For pairs: Keep Person A strictly on the left and Person B strictly on the right throughout.] Never let subjects make unmotivated turns, randomly reverse direction, U-turn, meander erratically, or swap left-right positions. [If a story-motivated turn is needed—such as stopping to enter a shop—explicitly write: decelerate/pause, look toward the specific doorway on the right/left, and execute one deliberate turn into that distinct interior/target while the camera follows continuously without duplicating earlier landmarks.] [For boarding/entering through a doorway: strictly one-way entry—once inside the new space, remain permanently inside; never step back out, retreat back down, or bounce backward across the threshold.]
 ```
 **Compact control keywords**: `Fixed spatial geography, distinct front-vs-back landmarks, consistent walking direction, locked 180-degree camera axis, fixed left-right positioning, strictly one-way entry with no bounce-back.`
 
@@ -67,16 +67,15 @@ Heavy Weapon Tracking, Enclosed Catcher & Aim-Impact Lock — Extremely Importan
 ```
 **Compact control keywords**: `Enclosed brass-catcher bag with zero loose casings, active physical barrel swivel, strict 1:1 barrel-to-impact alignment, crystal-clear foreground gunfire mix, raw optical lens with zero HUD.`
 
-### One-by-One Sequential Interaction Control Block
+### One-by-One Oncoming Sequential Interaction Control Block (*Chernobyl*-Style Corridor Send-Off)
 ```text
 CRITICAL INTERACTION RULE:
-Only ONE person approaches and interacts with the subject at any given moment.
-Each interaction must finish completely—with that person moving completely away—before the next person appears.
-Maintain clear intervals between people. Never allow multiple people to approach simultaneously, surround the subject, crowd the frame, block the subject, or touch the subject at the same time.
-The subject never stops moving forward, responding only with small smiles and brief nods.
-All interactions must feel spontaneous, natural, and unscripted—no staged greeting lines, no synchronized gestures.
+All encouraging staff members are positioned AHEAD along the protagonist's forward path and enter strictly ONE AT A TIME from the foreground left or foreground right edge ahead of her (NEVER approaching from behind).
+As the protagonist walks continuously straight forward toward the backward-tracking camera, each oncoming person interacts individually with quiet, grounded, solemn-yet-warm solidarity (restrained Chernobyl-style corridor send-off gravity—either quiet steady respectful applause or a single firm, weighty reassuring pat on her shoulder as they pass), then immediately passes completely behind her into the background corridor and exits frame before the next single person appears.
+Maintain a clear, quiet, uncrowded interval between each person. Never allow multiple people to approach simultaneously, surround her, crowd the frame, block her path, or touch her at the same time.
+The protagonist NEVER stops, hesitates, turns around, or changes walking direction—continuing straight forward with only quiet nods, brief grounded eye contact, or a faint restrained smile. Zero bubbly cheerleading, zero staged greeting lines, zero synchronized gestures.
 ```
-**Compact control keywords**: `One person at a time, sequential interactions, clear intervals, natural walking pace, no simultaneous approaches.`
+**Compact control keywords**: `One oncoming person at a time from ahead, solemn Chernobyl-style quiet applause and firm shoulder pats, pass completely behind into background, clear quiet intervals, unwavering straight-forward walk with zero direction reversal.`
 
 ### Ordinary-to-Headliner Presence Contrast Block
 ```text
@@ -93,7 +92,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Negative Prompt Bank
 - **Universal Documentary Core**:
-  `Plastic skin, airbrushed skin, waxy faces, missing pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, stepping back out after entering, bouncing backward out of doorway, retreating back down after boarding, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
+  `Beauty filter, retouched skin, skin smoothing, plastic skin, airbrushed skin, waxy faces, poreless skin, missing pores, blurred pores, smoothed skin, soft-focus skin, heavy foundation masking pores, excessive beauty filters, heavy acne, pimples, noticeable blemishes, red breakouts, acne scars, rough blotchy skin, CGI faces, exaggerated acting, forced smiling, stiff movements, unnatural eye movements, unmotivated direction reversal, randomly turning around mid-walk, erratic U-turn, screen-direction flip, 180-degree axis jump, swapping left-right positions, erratic meandering, stepping back out after entering, bouncing backward out of doorway, retreating back down after boarding, impossible spatial layout, duplicated landmark in opposite directions, repeating identical background after turning, inconsistent geography, duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces, facial distortion, identity inconsistency, abrupt camera transitions, excessive slow motion, commercial advertising style, music video aesthetics, artificial lighting, oversaturated colors, dialogue, speaking, narration, singing, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
   `Western facial features, Caucasian appearance, mismatched ethnicity.`
 - **Add for One-by-One Corridor Interactions**:
@@ -118,7 +117,7 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ### Archetype 2: Everyday Slice-of-Life Documentary ("普通人的生活切片")
 - **Reference Case**: Quiet Morning Commute — young Asian woman leaving her apartment, walking a quiet street, descending into the subway, standing by the train window as passing city reflections glide over her face, briefly noticing the lens with subtle curiosity, then looking back outside and stepping into morning sunlight.
-- **Recommended Shooting Rhythm**: 5–8s documentary beats alternating wide urban/domestic environments with candid close-ups.
+- **Recommended Shooting Rhythm**: Strictly 10s per clip (2–4s documentary beats inside each `0–10s` timeline), chaining multiple linked 10s parts to alternate wide urban/domestic environments with candid close-ups.
 - **Topic Inspiration Bank (12 Grounded Concepts)**:
   1. 一个人的早晨 (Waking up, curtains, boiling water, breakfast)
   2. 雨天去便利店 (Umbrella walk, hot coffee, watching rain by the glass window)
@@ -135,27 +134,29 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 - **Series Umbrellas**: 《普通的一天》 / 《城市里的她》 / 《没有发生什么的一天》.
 
 ### Archetype 3: Mundane-to-Sublime Visual Contrast (Sci-Fi Realism)
-- **Reference Case**: *The World Beyond the Door* (15s) — `0–4s` ordinary lived-in Chinese apartment bedroom waking up → `4–7s` putting on slippers, handheld follow to bedroom door, turning handle as faint blue light leaks in → `7–11s` opening the door directly onto outer space with an immense blue Earth and a realistic Chinese satellite drifting in orbit → `11–15s` over-the-shoulder silent awe illuminated by blue planetary light, slow push-in framing tiny ordinary bedroom against infinite space.
+- **Reference Case**: *The World Beyond the Door* (2×10s) — **Part 1 (0–10s)**: `0–4s` ordinary lived-in Chinese apartment bedroom waking up → `4–8s` putting on slippers, handheld follow to bedroom door → `8–10s` hand gripping and turning the handle as faint blue light leaks through the crack (do not reveal space yet). **Part 2 (0–10s)**: `0–5s` seamlessly opening the door directly onto outer space with an immense blue Earth and a realistic Chinese satellite drifting in orbit → `5–10s` over-the-shoulder silent awe illuminated by blue planetary light, slow push-in framing tiny ordinary bedroom against infinite space.
 - **Director's Key**: Keep `0–7s` relentlessly mundane and documentary-real; zero sci-fi cues before the door opens.
 
 ### Archetype 4: Backstage-to-Spotlight 2×10s Series (Korean Stadium Concert)
-- **Part 1 — The Ordinary Walk (10s)**:
-  - `0–2s`: Dim backstage corridor; realistic close-up (fine visible pores, clean natural skin texture); casual, ordinary walk with relaxed shoulders.
-  - `2–8s`: Backward handheld tracking; sequential one-by-one encouragement (male dancer shoulder pat → pause → female performer reassuring pat → pause → crew member double pat → pause → dancer quick high-five) with `CRITICAL INTERACTION RULE`; she keeps walking with small smiles/nods.
-  - `8–10s`: Corridor darkens; bright stage lights spill through black curtains; distant cheering swells; rear follow ending right before she crosses the curtain (do not reveal stadium yet).
-- **Part 2 — The Transformation (10s)**:
-  - `0–2s`: Seamless continuation crossing the black curtain into the 360° multi-tier stadium packed with shimmering LED light sticks.
-  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful stride, composed gaze) backed by the `Visual Contrast` block.
-  - `6–8s`: Backward tracking along extended central runway → brief intimate close-up (pores, subtle sweat, stage light reflections in eyes).
-  - `8–10s`: Stops at center runway, calm self-assured scan across crowd, smooth circular orbit pulling into an ultra-wide shot.
-- **Optional Part 3 — After the Spotlight**: Leaving stage → backstage fluorescent corridor → wiping sweat → quiet dressing room mirror reflection while distant cheering fades.
+- **Part 1 — The Ordinary Walk & *Chernobyl*-Style Corridor Send-Off (10s)**:
+  - **Camera locked strictly front backward-tracking for all 0–10s** (NEVER flipping from front to rear mid-clip, preventing any sudden 180° turn-around).
+  - `0–2s`: Bright, well-lit utilitarian fluorescent backstage corridor (clearly illuminating the face so fine facial pores and crisp unretouched skin texture are sharply visible with zero beauty filter); casual, ordinary straight-forward walk toward the camera with relaxed shoulders.
+  - `2–8s`: Unbroken backward handheld tracking as she walks continuously straight forward; oncoming staff positioned **ahead** enter strictly **one by one** from foreground left/right with quiet, solemn *Chernobyl*-style camaraderie (first person ahead clapping quietly and respectfully as she passes → clears behind into background → clear quiet interval → second oncoming crew member giving a firm, weighty reassuring shoulder pat and silent nod → clears behind → third oncoming staff member clapping quietly with solemn warmth as she passes). Backed by `CRITICAL INTERACTION RULE`.
+  - `8–10s`: Still walking continuously straight forward toward the backward-tracking camera as bright stage spotlight beams spill from strictly ahead across her face and jacket while muffled arena cheering swells louder—ending right before she pushes through the black stage curtain (zero turn-around, zero stadium reveal yet).
+- **Part 2 — Crossing the Curtain & The Transformation (10s)**:
+  - **Camera locked strictly front backward-tracking on the stage side for all 0–10s** (matching the exact forward walking vector of Part 1 with zero front-to-back camera flip).
+  - `0–2s`: Seamless continuation as she pushes cleanly straight forward out through the heavy matte-black curtain **toward the camera** onto the vast open stage; behind and around her erupts the enormous 360° multi-tier enclosed stadium packed with tens of thousands of spectators and an endless shimmering ocean of LED light sticks.
+  - `2–6s`: Immediate, effortless presence transformation (upright posture, lifted chin, open shoulders, purposeful stride straight forward along the reflective central runway) backed by the `Visual Contrast` block.
+  - `6–8s`: Smooth backward-tracking razor-sharp close-up along the runway (clearly visible fine facial pores, crisp skin texture, zero beauty filter, subtle glistening perspiration, stage light reflections in eyes).
+  - `8–10s`: She comes to a calm, grounded stop near the center runway, firmly settled onstage as the camera pulls smoothly wider in front of her, framing her lone poised figure against the towering 360° stadium light-stick ocean.
+- **Optional Part 3 — After the Spotlight**: Leaving stage → bright utilitarian backstage fluorescent corridor → wiping sweat → quiet dressing room mirror reflection while distant cheering fades.
 
 #### Standard Series Continuity & Handoff Table
-| 衔接项 | Part 1（后台出场 0–10s） | Part 2（万人登台 10–20s） |
+| 衔接项 | Part 1（后台迎面送行 0–10s） | Part 2（万人登台 0–10s） |
 | :--- | :--- | :--- |
-| 人物 | 同一韩国年轻女艺人（面部特征锁定） | 完全一致（身份、五官、发型、妆容锁定） |
+| 人物 | 同一韩国年轻女艺人（面部特征、细致毛孔与无美颜真实肤质锁定） | 完全一致（身份、五官、发型、妆容与细致毛孔严格锁定） |
 | 服装 | 简约写实韩式舞台服 | 完全一致（严禁换装） |
-| 气场状态 | 普通人平常走路、松弛低调 | 跨过幕布瞬间切换为挺拔自信的巨星气场 |
-| 行进方向与轴线 | 沿直线持续向前走向舞台入口（不掉头、不越轴） | 承接同一向前方向穿过幕布走上延伸台（方向一致） |
-| 镜头运动 | 后台前方倒退跟拍 → 结尾切至背后跟拍 | 延续背后跟拍穿过幕布 → 前方倒退 → 360°环绕拉远 |
-| 衔接帧 | 背对镜头即将跨过黑色幕布（不提前露体育场） | 延续同一跨步动作穿过黑色幕布，瞬间揭示体育场 |
+| 气场状态 | 普通人平常走路、松弛低调、沉静克制 | 跨过黑幕瞬间切换为挺拔自信的巨星气场 |
+| 行进方向与镜头锁 | 全程 10s 锁定**前方倒退跟拍**，主角持续直线朝镜头向前走（严禁段内从前切到后引发突然转身） | 全程 10s 延续**舞台侧前方倒退跟拍**，主角持续直线穿过黑幕走上延伸台（零掉头、零回弹） |
+| 互动机制 | 前方迎面而来/通道前侧的工作人员**逐个**以《切尔诺贝利》式庄重鼓掌或沉稳拍肩致意，擦肩后退入身后背景 | 单人登台零分身、严禁复制同脸人物 |
+| 衔接帧 | 直线前行逼近前方黑幕、舞台光束打亮面部（不提前露体育场） | 承接同一向前跨步从黑幕直穿而出踏上延伸台，360° 体育场灯海瞬间展开 |
