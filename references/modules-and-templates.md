@@ -6,12 +6,17 @@ Use these modular blocks and blueprints when composing or revising documentary r
 
 ## 1. Reusable Control Blocks
 
-### Microscopic Human & Skin Realism Block
+### Anti-AI-Face, Fine Pores & Restrained Natural Skin Imperfections Block (Pure Positive — Single-Box Safe)
 ```text
-Human Realism & Pore-Level Skin Detail — Extremely Important:
-Render a completely unretouched, raw 4K optical documentary human face with strictly zero beauty filter: fine facial pores clearly visible across the cheeks, nose, and forehead, crisp high-definition natural skin texture, distinct real skin micro-grain, delicate fine facial vellus hairs (peach fuzz), subtle natural skin tone variations, realistic fine under-eye texture, delicate creases around the eyes, realistic eyelashes, natural blinking, natural subtle skin sheen, and tiny involuntary facial muscle movements. Zero beauty filters, zero retouching, zero skin smoothing, zero poreless/blurred/airbrushed/waxy/plastic skin, zero heavy foundation masking real facial pores.
+An ordinary, unglamorous young [East Asian / subject] (mid-20s) with plain everyday facial features, slightly fuller natural cheeks, unshaped natural eyebrows, calm/tired eyes, and messy stray strands of straight black hair falling loosely across the cheek. Completely bare, unretouched matte skin matching the dim cold ambient light: clearly visible fine facial pores across the cheeks, nose, and forehead, subtle natural skin imperfections (faint old acne marks, tiny natural moles or light freckles, slight natural uneven tone across the cheeks, subtle under-eye shadows and fine creases), faint cold pink flush on the nose tip and cheeks, calm unpainted natural lips, natural blinking, and tiny involuntary facial muscle movements.
 ```
-*(Add environment-specific cues as needed: `cheeks naturally flushed from the cold, tiny snowflakes on eyelashes, visible breath vapor` OR `subtle glistening natural perspiration under bright practical and stage lights`.)*
+*(CRITICAL: Avoid grime/frostbite SFX overkill words like `gritty`, `wind-chapped`, `scuffed face`, `dry cracked lips`, or `heavy frost on eyelashes`—modern models like Muse 2 turn those into muddy grey blotches and PS5 survival-game SFX makeup. Keep skin clean and bare with subtle, restrained real-human imperfections.)*
+
+### 35mm Indie-Film Low-Key Underexposure & Matte Material Block (Anti-Softbox / Anti-HDR — Single-Box Safe)
+```text
+Raw observational East Asian indie film footage (handheld 35mm cinema realism, quiet unscripted candid moment). Shot on 35mm film stock with tight 85mm telephoto close-up optics, very shallow optical depth of field melting the background into heavy soft dark bokeh, natural lens softness, fine organic 35mm film grain, and subtle low-light shadow noise. Deliberately underexposed low-key overcast natural daylight: the face sits half in dim cool blue-grey ambient side light and half in deep natural shadow—strictly ambient light with rich crushed black shadows in hair, matte clothing folds (thick fuzzy pilling wool coat, coarse matte knit beanie/scarf, heavy matte faded cotton-canvas parka), and deep background, graded in a muted cold slate-blue desaturated indie-film palette.
+```
+**Compact control keywords**: `35mm indie-film realism (NO 4K/National Geographic/expedition camera), deliberately underexposed low-key ambient side light, rich crushed black shadows (blocks AI front softbox glow), tight 85mm shallow optical bokeh, matte light-absorbing textiles, fine organic 35mm grain.`
 
 ### Audio — Absolutely No Dialogue Block (Default)
 ```text
@@ -32,11 +37,11 @@ Steady front-three-quarter side handheld tracking shot (~45-degree front-side an
 ```
 **Compact control keywords**: `Preferred front-three-quarter side tracking (~45° front-side, NOT flat 90° profile), natural heel-to-toe micro-sway, continuous forward walk, consistent unbroken scenery, fixed camera side (ZERO negative motion verbs).`
 
-### Physical Lighting, Atmospheric Media & Weathered Material Realism Block (Cinema-Grade Documentary Texture)
+### Physical Lighting, Atmospheric Media & Weathered Material Realism Block (Bright / Street / Interior Documentary Scenes)
 ```text
-Directional physical lighting with authentic shadow falloff ([e.g., low-angle raking sun cutting through faint haze / cool blue-hour shadows broken by warm amber streetlamp pools]), subtle atmospheric media ([floating backlit dust motes / damp asphalt reflections / dew-edged leaves]), weathered matte lived-in surface textures ([scuffed gray concrete, weathered peeling brick, slightly rumpled faded matte cotton, worn sneakers]), natural highlight roll-off, fine organic 35mm sensor grain, and muted desaturated natural documentary color grading.
+Directional physical lighting with authentic shadow falloff ([cool overcast ambient skylight / cool blue-hour shadows broken by warm amber streetlamp pools / utilitarian overhead fluorescent falloff without artificial front fill]), subtle atmospheric media ([floating dust motes / damp asphalt reflections / winter mist]), heavy matte light-absorbing lived-in textures ([weathered peeling concrete, scuffed gray stone, thick fuzzy pilling wool, faded matte cotton-canvas, worn sneakers]), authentic 35mm lens softness, fine organic film grain, and muted desaturated indie-film documentary color.
 ```
-**Compact control keywords**: `Directional raking/practical light contrast, deep realistic shadows, floating dust/mist/wet reflections, weathered matte textures, natural highlight roll-off, fine sensor grain, muted desaturated documentary color.`
+**Compact control keywords**: `Directional ambient light with rich dark shadows, zero front fill light, matte light-absorbing lived-in textiles (avoid shiny wet hardshell), 35mm organic grain, muted desaturated indie-film color.`
 
 ### Single-Instance Character Lock Block (Zero Cloning)
 ```text
@@ -94,7 +99,7 @@ The shift must happen immediately upon crossing the curtain—subtle, effortless
 An enormous world-class enclosed stadium arena featuring multiple stacked tiers of curved seating wrapping continuously around the venue in a 360-degree configuration. Every seating level—from the immediate audience barriers to the highest upper decks—is densely packed with tens of thousands of spectators. Countless glowing LED light sticks form an endless shimmering ocean of blue, purple, pink, and white lights. An expansive central performance platform connects to long elevated runways with reflective black flooring, subtle illuminated runway edges, giant LED screens, massive overhead lighting rigs, and sweeping spotlights.
 ```
 
-### Negative Prompt Bank (Static Artifacts Only — NEVER Put Motion Verbs Like Turning/Reversing/Stepping Back!)
+### Optional Negative Prompt Bank (Dual-Box UIs ONLY — OMIT Completely in Single-Box Models Like Muse / Sora / Veo / Seedance; NEVER Put Motion Verbs!)
 - **Universal Documentary Core (Compact Static-Only)**:
   `Beauty filter, retouched skin, skin smoothing, plastic skin, airbrushed skin, waxy faces, poreless skin, missing pores, heavy acne, severe breakouts, dense pimples, acne scars, CGI faces, duplicated protagonist, cloned person, identical twin, doppelganger, cloned faces, facial distortion, flat lighting, oversaturated HDR, commercial advertising style, music video aesthetics, excessive slow motion, dialogue, speaking, narration, singing, background music, subtitles, watermarks.`
 - **Add for East Asian / Chinese / Korean Subject**:
@@ -114,10 +119,17 @@ An enormous world-class enclosed stadium arena featuring multiple stacked tiers 
 
 ## 2. Four Core Documentary Archetypes
 
-### Archetype 1: Outdoor Nature Documentary (BBC Earth / National Geographic)
-- **Reference Case**: Young East Asian woman climbing a steep snowy mountain peak, reaching the summit, intimate cold-weathered close-up (flushed cheeks, snow on eyelashes, breath vapor), turning to hold ~2s direct eye contact with the lens without a forced smile, then turning back toward the peaks as the camera pulls into a vast wide shot.
-- **Pacing**: Wide establishing climb → handheld rear/side follow → intimate side-profile close-up → summit pause → 2-second direct eye-contact hold → look away → slow wide pullback.
-- **Soundscape**: High-altitude wind, boots crunching in deep snow, quiet breathing.
+### Archetype 1: Outdoor Alpine / Nature 35mm Indie Documentary (Anti-CGI Editorial Cut)
+- **Reference Case**: Ordinary, unglamorous young East Asian woman climbing a snowy mountain slope in bleak overcast winter light—wearing a heavy matte faded black cotton-canvas winter parka, thick coarse matte charcoal knit beanie, and dark matte wool scarf (avoiding glossy wet hardshell rubber shaders). Bare unretouched matte face in dim cool overcast light with fine pores, subtle natural skin imperfections (faint old acne marks, tiny moles, slight uneven tone, cold pink nose tip), and calm closed unpainted lips (zero grime/frostbite SFX overkill).
+- **Physically Real 10s Structure (Editorial Cut — NO Impossible Aerial Pullback)**:
+  - `0–6s`: Tight 85mm telephoto 35mm-film close-up (front-three-quarter side angle) taking two slow heavy steps uphill and pausing to catch her breath, half-lit by dim cool overcast light with deep crushed black shadows, slow blinking, stray dark hairs shifting in cold air, faint breath mist, dark rock and snow melting into heavy soft bokeh.
+  - `6–10s`: **Clean editorial film cut** to a wide static 35mm landscape shot from a distant rocky vantage point across the valley, revealing her lone tiny dark figure standing along the sweeping snow-covered mountain ridge across stark dark rock cliffs and low winter clouds.
+- **Soundscape**: Crunching boots on snow, soft steady breathing in cold air, subtle heavy parka fabric rustle, low distant winter wind across the open ridge (strictly zero dialogue or music).
+
+### Archetype 1B: Transit / Station Cold-Light Portrait Benchmark (35mm Indie Film Realism)
+- **Reference Case**: Ordinary, unglamorous young East Asian woman standing motionless beside a weathered peeling concrete commuter train platform pillar in deliberately underexposed low-key overcast daylight. Thick fuzzy pilling grey-taupe wool coat over muted dusty-plum ribbed knit sweater; bare matte face half in dim cool blue-grey side skylight and half in deep shadow with visible fine pores, subtle natural skin imperfections, cold pink nose tip, and messy stray black hairs across cheek.
+- **Pacing**: `0–5s` tight 85mm close-up with tiny natural breathing sway and slow blinking → `5–10s` out-of-focus commuter train gliding quietly through heavily blurred dark station bokeh behind her, casting subtle cool-grey reflections across the shadow side of her face.
+- **Soundscape**: Distant metallic rail rumble, faint winter draft across concrete, muffled faraway footsteps, soft wool fabric brush.
 
 ### Archetype 2: Everyday Slice-of-Life Documentary ("普通人的生活切片")
 - **Reference Case**: Quiet Morning Commute — young Asian woman leaving her apartment, walking a quiet street, descending into the subway, standing by the train window as passing city reflections glide over her face, briefly noticing the lens with subtle curiosity, then looking back outside and stepping into morning sunlight.

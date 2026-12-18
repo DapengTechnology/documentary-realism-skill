@@ -2,13 +2,14 @@
 name: documentary-video-prompts
 description: >-
   Write and refine ultra-realistic observational documentary video generation prompts
-  (for Seedance, Sora, Veo, Kling, Runway, etc.) with five-part structure, timed scene
-  breakdowns, microscopic skin/pore realism, strictly no-dialogue ambient audio,
-  visual/presence contrast, one-by-one sequential interactions, and multi-clip series
-  continuity. Use when writing, translating, splitting, or revising documentary-style
-  video prompts, pitching everyday documentary topics, or writing companion short-video
-  copy (纪录片质感视频提示词、超写实纪录片、毛孔真实感、无对白环境音、分镜时间轴、
-  反差感、后台上台、日常切片、10秒分段续写).
+  (for Muse, Seedance, Sora, Veo, Kling, Runway, etc.) with pure-positive single-box
+  structure (optional negative prompt for dual-box UIs), timed 10s scene breakdowns,
+  35mm indie-film low-key lighting, anti-AI-face & subtle natural skin imperfections,
+  strictly no-dialogue ambient audio, visual/presence contrast, one-by-one sequential
+  interactions, and multi-clip series continuity. Use when writing, translating, splitting,
+  or revising documentary-style video prompts, pitching everyday documentary topics, or
+  writing companion short-video copy (纪录片质感视频提示词、超写实纪录片、毛孔真实感、
+  自然皮肤瑕疵、反AI味、强压暗部、无对白环境音、分镜时间轴、反差感、后台上台、日常切片、10秒分段续写).
 ---
 
 # Documentary Realism Video Prompt Writer
@@ -19,7 +20,7 @@ Write copy-ready, ultra-realistic observational documentary video prompts. Focus
 
 Identify what the user needs and respond directly in that mode:
 
-1. **Write a new prompt**: Build the complete five-part prompt from the user's premise.
+1. **Write a new prompt**: Build the complete pure-positive 4-part prompt (adding optional Part 5 Negative Prompt only when a dual-box UI is requested) from the user's premise.
 2. **Revise an existing prompt**: Change only the requested dimension (e.g., ethnicity, skin pore detail, pacing, contrast, one-by-one interactions, stage scale) while preserving all previously locked rules (especially no-dialogue audio and continuity).
 3. **Split or continue a series**: Break any sequence exceeding 10 seconds into linked **10s** parts (`Part 1`, `Part 2`, `Part 3`...) with explicit continuity locks and a handoff table.
 4. **Translate / localize**: Convert seamlessly between English and Chinese without losing concrete cinematography, skin-detail, or negative-prompt constraints.
@@ -28,63 +29,71 @@ Identify what the user needs and respond directly in that mode:
 
 **Hard Duration Rule (Strict 10s Only)**: Every individual generated video prompt MUST be **strictly 10 seconds** (`Duration: 10 seconds`). Never generate prompts of any other duration (no 5s, 8s, 12s, 15s, 20s, 30s, etc.). Whenever a premise, action sequence, or reveal cannot fit cleanly within 10 seconds, automatically decompose it into multiple linked **10-second** prompts (`Part 1`, `Part 2`, `Part 3`...), each with its own `0–10s` timeline, strict continuity locks, and a handoff table.
 
-**Concise High-Signal Prompt Discipline (精炼短句、防过长乱套与粉红大象)**:
+**Concise High-Signal Prompt Discipline (精炼短句、单框纯正向防反读与粉红大象)**:
 - Keep every 10s prompt **clean, natural, and concise (~150–320 words)** with short, concrete visual sentences. Never bloat a 10s prompt to 600–800 words by pasting multiple repetitive `[Core Control Blocks]` or repeating the same instruction across four sections—excess length dilutes model attention and causes subjects to rush, overlap, or drift.
-- **No "Pink Elephant" action/motion prohibitions anywhere (正负面都严禁写“转向/掉头/倒退”等动作词)**: Video models (especially single-box generators like Muse, Seedance, Sora, Veo, Kling) often read action verbs in `Negative prompt:` literally and **execute them**—writing `Negative prompt: turning around, reversing direction, U-turn, stepping back` actually makes the character turn around every time!
-  - **NEVER** put motion/direction verbs (`turning around`, `reversing direction`, `U-turn`, `direction reversal`, `flip`, `stepping back`, `bouncing backward`, `retreating`, `running`, `swapping positions`, `changing/morphing scenery`) in either the positive prompt OR the Negative Prompt.
-  - **Keep Negative Prompt strictly to static visual/skin/identity/audio artifacts** (~12–18 tokens): e.g. `cloned person, duplicated protagonist, heavy acne, severe breakouts, beauty filter, airbrushed plastic skin, poreless skin, commercial ad style, slow motion, dialogue, speaking, narration, music, subtitles`.
-- **Top 2 AI Video Failure Priorities** (guard via **pure positive trajectory** + static-only negative tokens):
+- **Single-Box Pure-Positive Output by Default (单框模型默认彻底不输出 `Negative Prompt:` 块)**: Most modern video generators (Muse / Muse Video 2, Sora, Veo, Seedance, Runway, etc.) have **only ONE single prompt box** with no dedicated Negative Prompt field. Pasting `Negative Prompt: beauty filter, airbrushed plastic skin, oversaturated HDR, commercial ad style` into a single box causes models to **read those terms positively and inject porcelain smoothing + commercial HDR**!
+  - **Default**: Output a **pure-positive 4-part prompt** (Premise & Framing → Timeline `0–10s` → Camera, Exposure & Color → Audio — Absolutely No Dialogue) with **ZERO `Negative Prompt:` section inside the copy-ready prompt**. Express every visual, skin, lighting, solo-identity, and audio constraint 100% positively.
+  - **Dual-Box Exception**: Only append Part 5 (`Negative Prompt`, compact ~12–18 static-artifact tokens) when the user explicitly requests a negative prompt or specifies a dual-box workflow (e.g., ComfyUI / Wan / Kling dedicated negative field).
+- **No "Pink Elephant" action/motion prohibitions anywhere (正负面都严禁写“转向/掉头/倒退”等动作词)**:
+  - **NEVER** put motion/direction verbs (`turning around`, `reversing direction`, `U-turn`, `direction reversal`, `flip`, `stepping back`, `bouncing backward`, `retreating`, `running`, `swapping positions`, `changing/morphing scenery`) in either the positive prompt OR an optional Negative Prompt.
+  - Even in a dual-box Negative Prompt, keep tokens strictly to **static visual/skin/identity/audio artifacts** (~12–18 tokens).
+- **Top 2 AI Video Failure Priorities** (guard via **pure positive trajectory** + explicit identity anchors):
   1. **Direction & Scenery Stability (不能走着走着方向和风景变了)**: Anchor strictly with positive motion & geography (`walks steadily straight ahead from left to right along a continuous tree-lined street as storefronts glide smoothly past in the background`), zero motion-prohibition words.
-  2. **Zero Character Clones (人物不能出现复制体)**: State positively that the protagonist is the sole main figure (and any extras look clearly distinct), backed by static negative tokens `cloned person, duplicated protagonist`.
+  2. **Zero Character Clones (人物不能出现复制体)**: State positively that the protagonist is the sole main figure (`Only ONE lone climber / main subject is present`; any extras look clearly distinct).
 - **Only load specialized modules when the scene actually needs them** (e.g., handwriting, firearms, 360° stadium). Keep everyday prompts lean and focused.
 
 **Default output language**: Write the video prompt in **English** (best model adherence across Seedance, Sora, Veo, Kling, etc.) unless the user asks for Chinese or bilingual output. Wrap the prompt in a clean code block so it is ready to copy, followed by a brief 1–3 line director's note highlighting the key control points.
 
 ---
 
-## Five-Part Prompt Structure
+## Prompt Structure (4-Part Pure-Positive Default; Optional Part 5 for Dual-Box UIs Only)
 
 Build every full prompt in this exact order:
 
 1. **Premise & Framing**
-   - Documentary aesthetic reference (e.g., BBC Earth / National Geographic / observational behind-the-scenes documentary, candid unscripted footage—never a commercial or staged MV).
-   - Subject identity: age, ethnicity/facial anatomy (e.g., natural East Asian / Chinese / Korean facial features), hair, understated makeup, realistic clothing.
-   - Setting & atmosphere, plus mandatory target duration (`Duration: 10 seconds` — strictly 10s only; never output any other duration).
+   - **35mm Indie Film Realism Anchor (避免商业风光片/数码游戏 CG 触发词)**: Anchor visually in **`Raw observational East Asian indie film footage (handheld 35mm cinema realism, quiet unscripted candid moment)`** (or equivalent gritty 35mm cinema documentary)—**avoid** `BBC Earth / National Geographic`, `4K`, `ultra-detailed`, `expedition camera`, or glowing scenic buzzwords (`raking sun`, `backlit floating crystals`), which push modern models (Muse 2, Veo, Grok) straight into glossy HDR wallpaper or PS5 survival-game CG.
+   - **Anti-AI-Template Subject Identity**: Explicitly anchor **ordinary, unglamorous human bone structure** (`ordinary, unglamorous young East Asian woman in her mid-20s with plain everyday facial features, slightly fuller natural cheeks, unshaped dark eyebrows, calm/tired eyes, messy stray strands of straight black hair`) so the model breaks out of its default symmetrical porcelain AI-beauty face.
+   - **Matte Light-Absorbing Wardrobe**: Prefer heavy matte textiles that absorb light naturally (`thick fuzzy pilling wool coat`, `coarse matte knit beanie and wool scarf`, `heavy matte faded cotton-canvas winter parka`, `muted ribbed knit sweater`). Avoid shiny/wet technical nylon or `scuffed dark hardshell` in close-ups (modern models render them with rubbery plastic/PS5 specular shaders).
+   - Setting & atmosphere, solo/headcount lock (`Only ONE lone climber / main subject is present`), plus mandatory target duration (`Duration: 10 seconds` — strictly 10s only; never output any other duration).
    - For `Part 2+` clips: open with `Continue seamlessly from Part N` and restate identical facial identity, hairstyle, makeup, outfit, body proportions, and venue.
 2. **Scenes / Timed Timeline (Strictly 0–10s per Prompt)**
-   - Every single prompt MUST use explicit time spans totaling **10 seconds** (e.g., `0–2s`, `2–8s`, `8–10s` or `0–3s`, `3–7s`, `7–10s`), with one clear physical action and camera move per beat.
-   - If a story or multi-beat concept needs more than 10 seconds, never stretch a single prompt past 10s (and never output 15s, 20s, etc.)—instead, automatically decompose it into multiple linked **10-second** prompts (`Part 1`, `Part 2`, `Part 3`...), each following the full five-part structure with a `0–10s` timeline and a continuity handoff table.
-3. **Cinematography, Physical Lighting & Material Realism (前侧机位 + 物理光影质感)**
-   - **Default Camera Angle — Front-Three-Quarter Side Tracking (默认前侧机位，非 90° 正侧机位)**: Default to a **front-three-quarter side observational handheld tracking shot (`front-three-quarter side tracking shot` / 侧前方约 45° 跟拍)** retreating/gliding smoothly ahead and to one side of the subject—NOT a flat 90-degree pure side profile and NOT dead-center commercial head-on framing. Front-three-quarter tracking clearly captures both eyes, facial pores, and subtle micro-expressions while preserving strong side-lit shadow depth and unwavering forward momentum. Use authentic `natural heel-to-toe walking micro-sway`, a 35mm documentary lens, shallow depth of field for close-ups, and continuous movement without abrupt cuts.
-   - **Physical Lighting Contrast, Atmospheric Media & Weathered Textures (物理光影压差 + 空气介质 + 旧物磨损材质)**: Never settle for generic flat light phrases like `warm sunlight` or `bright daylight` alone—always anchor **directional light physics & tactile grit**:
-     - Directional light & real shadow falloff (`low-angle raking sun`, `diagonal shafts cutting through haze`, `cool blue-hour shadows cut by warm amber sodium streetlamp pools`, `deep cool shadows in doorways`).
-     - Atmospheric media (`floating backlit dust motes`, `faint morning haze`, `wet asphalt reflections`, `damp leaf specular highlights`).
-     - Weathered matte lived-in surfaces (`weathered peeling brick`, `scuffed gray concrete`, `slightly rumpled faded matte cotton`, `heavy matte wool/nylon`, `dusty worn sneakers`).
-     - Raw documentary optics (`natural highlight roll-off`, `fine organic sensor grain`, `muted desaturated natural documentary color grading`).
-   - Explicit anti-gloss reminders: exclude `flat lighting, oversaturated HDR, commercial ad style, slow motion` in the static-only Negative Prompt.
+   - Every single prompt MUST use explicit time spans totaling **10 seconds** (e.g., `0–6s`, `6–10s` or `0–3s`, `3–7s`, `7–10s`), with one clear physical action and camera move per beat.
+   - **Physically Achievable Cinema Editing (实拍物理法则：特写转大远景用实拍硬切，禁用超物理倒飞变焦)**: Never write an impossible continuous camera move inside 10s (such as starting on a tight 85mm close-up and floating 200m backward/upward into a sweeping aerial mountain panorama in 3 seconds)—impossible camera physics force video models out of live-action 35mm film space into CGI/drone-VFX/video-game cutscene rendering. When a 10s clip needs both an intimate close-up and a vast panoramic reveal, use a **`Clean editorial film cut to a wide static 35mm landscape shot from a distant vantage point`** (e.g., `0–6s` 85mm close-up → `6–10s` clean editorial cut to wide 35mm panorama), or split into two linked 10s parts.
+   - If a story or multi-beat concept needs more than 10 seconds, never stretch a single prompt past 10s—automatically decompose it into multiple linked **10-second** prompts (`Part 1`, `Part 2`, `Part 3`...), each with a `0–10s` timeline and a continuity handoff table.
+3. **Camera, Exposure & Color (强压暗部防假补光 + 85mm 光学景深 + 35mm 胶片质感)**
+   - **Camera Framing**:
+     - For **walking / tracking** scenes: default to a **front-three-quarter side observational handheld tracking shot (`front-three-quarter side tracking shot` / 侧前方约 45° 跟拍)** moving steadily ahead and slightly to one side of the subject—NOT a flat 90° pure side profile and NOT dead-center commercial head-on framing.
+     - For **intimate portrait / expression** beats: use a **tight `85mm telephoto 35mm-film close-up` with very shallow optical depth of field (`melting the background into heavy soft dark bokeh`)**—avoid awkwardly sharp medium shots that expose procedural CG/UE5 background textures.
+   - **Deliberate Underexposure & Crushed Blacks (反“自动正面柔光箱补光”与“暗部抬灰”硬规则)**: Modern RLHF-aligned video models aggressively paint an invisible warm front fill-light onto faces and lift blacks into muddy HDR grey. Actively counter this in moody, transit, winter, outdoor, or overcast scenes with:
+     - `Deliberately underexposed low-key natural overcast daylight` (or dim ambient side skylight)
+     - `Face sits half in dim cool ambient side light and half in deep natural shadow` — strictly ambient environment light, zero artificial front glow
+     - `Rich crushed black shadows in hair, dark clothing folds, dark rock/structures, and deep background`
+     - `Shot on 35mm film stock with authentic natural lens softness, fine organic film grain, subtle low-light shadow noise, and a muted cold slate-blue desaturated indie-film palette`
+     - *(For explicitly bright utilitarian interiors such as backstage fluorescent corridors, keep authentic raw practical overhead fluorescent falloff without artificial beauty fill light.)*
 4. **Audio — Absolutely No Dialogue (Default Hard Rule) & Clean Mix Hierarchy**
    - Unless the user explicitly asks for speech or music, **always** enforce:
-     - `No dialogue, no speaking, no narration, no voice-over, no singing, no whispered words, no intelligible speech.`
-     - All characters remain completely silent throughout.
-     - No background music, no artificial dramatic soundtrack, no synthetic SFX.
-   - List 5–8 concrete, scene-specific **diegetic environmental sounds** (e.g., wind, snow crunching, breathing, rustling bedsheets, slippers on floor, door handle clicking, backstage footsteps, fabric movement, soft hand-on-shoulder pats, distant-to-roaring stadium cheering, arena reverberation).
-   - **Foreground vs. Background Audio Hierarchy (High-Noise Scenes)**: When a sharp primary sound (e.g., gunfire, mechanical clicks, footsteps) coexists with loud ambience (helicopter rotors, high wind, stadium roar), explicitly rank the primary sound as **crystal-clear foreground priority** and keep wind/rotors as a **controlled, lower-volume background bed**. Never write `violent wind hammering the microphone` (which induces muddy clipping); exclude `muffled primary sound, drowned out by wind noise, distorted microphone wind clipping, muddy audio mix` in the Negative Prompt.
-5. **Negative Prompt (Compact & Static-Artifacts Only — ZERO Motion Verbs)**
-   - Keep to a crisp 1-line list (~12–18 targeted static tokens): `cloned person, duplicated protagonist, heavy acne, severe breakouts, beauty filter, airbrushed plastic skin, poreless skin, flat lighting, oversaturated HDR, commercial ad style, slow motion, dialogue, speaking, narration, music, subtitles, watermarks`.
-   - **HARD BAN**: Never include motion/direction verbs (`turning around`, `reversing direction`, `U-turn`, `stepping back`, `bouncing backward`, `running`, `morphing scenery`) in the Negative Prompt—video models read them literally and trigger the exact unwanted movement!
+     - `Completely silent protagonist; zero dialogue, zero speaking, zero narration, zero voice-over, zero singing, zero whispered words, zero music.`
+   - List 4–6 concrete, scene-specific **diegetic environmental sounds** (e.g., distant metallic rail rumble, boots crunching snow, soft steady breathing in crisp cold air, subtle matte fabric rustle, faint wind across concrete or open ridge, footsteps, soft hand-on-shoulder pats, distant-to-roaring stadium cheering).
+   - **Foreground vs. Background Audio Hierarchy (High-Noise Scenes)**: When a sharp primary sound (e.g., gunfire, footsteps, breathing) coexists with loud ambience (helicopter rotors, high wind, stadium roar), rank the primary sound clearly in the foreground and keep wind/rotors controlled low in the background bed. Never write `violent wind hammering the microphone`.
+5. **Optional Negative Prompt (Dual-Box UIs ONLY — Omit by Default for Single-Box Models)**
+   - **OMIT this section completely by default** for single-box generators (Muse, Sora, Veo, Seedance, Runway) so negative tokens never bleed positively into the output.
+   - Only include it when the user explicitly requests a Negative Prompt or uses a dual-box tool with a separate Negative Prompt field. Keep it a compact 1-line static-artifact list (~12–18 tokens) with **ZERO motion/direction verbs**: `cloned person, duplicated protagonist, heavy acne, severe breakouts, beauty filter, airbrushed plastic skin, poreless skin, flat lighting, oversaturated HDR, commercial ad style, slow motion, dialogue, speaking, narration, music, subtitles, watermarks`.
 
 ---
 
 ## Core Realism Rules (Always On)
 
-### 1. Microscopic Human & Skin Realism (Fine Facial Pores Clearly Visible, Zero Beauty Filter / 脸上细致毛孔可见，无美颜)
-**Default hard rule on every human subject**: Never describe a face as merely "beautiful" or "realistic," and **never soften skin detail** with vague cosmetic words like `flawless`, `smooth`, `clean`, or `clear complexion` in the positive prompt (which cause video models to apply beauty smoothing and erase pores). Always enforce **脸上细致毛孔可见，无美颜** across **Premise**, **Close-Up Timeline beats**, **Human Realism block**, and **Cinematography**:
-- **Mandatory positive micro-detail**: `fine facial pores clearly visible across the cheeks, nose, and forehead`, `crisp high-definition natural skin texture and distinct real skin micro-grain`, `completely unretouched face with strictly zero beauty filter`, `delicate fine facial vellus hairs (peach fuzz)`, `subtle natural skin tone variations`, `realistic fine under-eye texture and delicate creases around the eyes`, `raw unretouched optical camera skin rendering`.
-- **Well-exposed facial lighting by default**: Unless the user explicitly requests a dark or night scene, avoid murky, dim, or underexposed indoor/backstage corridors that crush facial micro-detail; use well-exposed natural daylight or bright utilitarian practical overhead lighting so fine facial pores and crisp skin texture remain unmistakably visible on camera.
-- **Avoid acne/blemish over-triggering without losing pore sharpness**: Do **not** write vague phrases like `skin imperfections` or `blemishes` (or even `without acne or blemishes` — pink-elephant risk) in the positive prompt. Keep the positive prompt focused purely on **fine visible facial pores, crisp natural skin texture, and zero beauty filter**, and place `heavy acne, pimples, noticeable blemishes, breakouts, acne scars, rough blotchy skin` alongside `beauty filter, retouched skin, skin smoothing, poreless skin, missing pores, blurred pores, soft-focus skin, airbrushed skin, waxy skin, plastic skin, heavy foundation masking pores` strictly in the **Negative Prompt**.
-- Environment-matched physiological cues: cold-flushed cheeks and reddened nose, tiny snowflakes on eyelashes, visible breath vapor in cold air, or subtle glistening natural skin sheen/perspiration under practical/stage lights.
-- Natural blinking, realistic eye reflections, and tiny involuntary facial muscle movements.
-- Explicitly forbid beauty filters, retouching, poreless/blurred/smoothed/airbrushed/waxy/plastic skin, and heavy foundation masking pores.
+### 1. Anti-AI-Face, Fine Pores & Restrained Natural Skin Imperfections (破 AI 模板脸 + 细致毛孔 + 克制自然皮肤瑕疵)
+**Default hard rule on every human subject**: Never describe a face as merely "beautiful" or "realistic," and **never soften skin detail** with cosmetic/AI-polish words (`flawless`, `smooth`, `clean complexion`, `clear skin`, `4K`, `ultra-detailed`) in the positive prompt. Enforce raw human realism positively across **Premise**, **Close-Up beats**, and **Camera/Exposure**:
+- **Shatter the AI symmetrical pretty-template face**: Anchor **ordinary, unglamorous bone structure** (`ordinary, unglamorous young East Asian woman with plain everyday facial features`, `slightly fuller natural cheeks`, `unshaped natural eyebrows`, `stray messy strands of straight black hair falling loosely across the cheek`).
+- **Clean bare matte skin + fine pores + subtle natural skin imperfections (克制精准甜点区)**:
+  - `completely bare, unretouched matte skin matching the dim ambient light`
+  - `fine facial pores naturally visible across the cheeks, nose, and forehead`
+  - `subtle natural skin imperfections (faint old acne marks, tiny natural moles or light freckles, slight natural uneven tone across the cheeks, subtle under-eye shadows and fine creases)`
+  - `subtle natural cold pink flush on cheeks and nose tip` (or subtle natural sheen/perspiration under stage lights), `calm unpainted natural lips`, `natural blinking`, and `tiny involuntary facial muscle movements`.
+- **HARD BAN on survival-horror / grime SFX overkill (严禁堆砌泥垢冻伤特效词)**: Never stack harsh grime/frostbite buzzwords (`gritty`, `wind-chapped`, `scuffed face`, `heavy frost/ice crust on eyelashes`, `dry cracked bleeding lips`, `muddy`) in the positive prompt—modern models (especially Muse 2) over-interpret these into grey muddy cheek blotches, thick fake white eyelash crust, and PS5 survival-game SFX makeup! Keep skin **clean and bare**, with only **subtle, restrained real-human imperfections** (faint old acne marks, tiny moles/freckles, pores, slight uneven tone, cold pink nose tip).
+- **Lighting that preserves real skin relief (防“假正面补光”糊成瓷肌)**: In moody, overcast, outdoor, or transit scenes, deliberately underexpose with dim side ambient light (`Deliberately underexposed low-key natural overcast daylight`, `face half in dim cool ambient side light and half in deep natural shadow`, `rich crushed black shadows`) so real skin relief, subtle imperfections, and pore shadows stay crisp instead of getting washed out by AI auto-relighting. Only use bright utilitarian overhead lighting when the scene specifically calls for bright interiors (like fluorescent backstage corridors).
+- **Single-box vs. Dual-box**: In single-box prompts (default), **never** paste `beauty filter / plastic skin / poreless skin` into a `Negative Prompt:` block (prevents single-box positive bleed!). Reserve negative skin-artifact tokens strictly for dual-box tools when requested.
 
 ### 2. Restrained, Unscripted Performance
 - Favor quiet, authentic micro-expressions (exhaustion, focus, calm relief, subtle curiosity, understated amazement) over theatrical acting.
@@ -92,7 +101,7 @@ Build every full prompt in this exact order:
 - For everyday slice-of-life scenes, treat the camera as an invisible observer—no posing for the lens.
 
 ### 3. Demographic & Identity Precision
-- When the user specifies an Asian, Chinese, or Korean subject, describe the facial structure and features explicitly in the premise and close-ups (e.g., `natural East Asian facial features, dark brown eyes, natural black hair`), and exclude mismatched traits (e.g., `Western facial features, Caucasian appearance`) in the Negative Prompt.
+- When the user specifies an Asian, Chinese, or Korean subject, describe the ordinary facial structure and features explicitly in the premise and close-ups (e.g., `ordinary, unglamorous young East Asian woman with plain everyday facial features, dark brown eyes, natural straight black hair`), and exclude mismatched traits (`Western facial features, Caucasian appearance`) in the optional Negative Prompt only when using a dual-box UI.
 
 ### 4. Consistent Walking Direction, Spatial Geography & Camera Axis Lock (方向、空间地理与轴线锁定)
 Video models frequently scramble geography when subjects shift direction—for example, making them turn around mid-walk and hallucinating the exact same forward landmark (like an athletic field) behind them too. Enforce strict spatial and directional continuity in every walking clip:
@@ -107,7 +116,7 @@ Video models frequently scramble geography when subjects shift direction—for e
 When a protagonist moves from one spot to another (e.g., rising from a desk to walk to a chalkboard) or shares a room with background extras, video models frequently hallucinate a "residual clone" of the exact same person still seated/lying at the desk or copy the protagonist's face/outfit onto other people. Prevent character duplication structurally:
 - **Explicitly declare exact headcount & empty furniture**: In solo scenes, explicitly state `Only ONE single person is present in the entire room; every other desk and chair is completely empty`. Whenever the subject leaves a seat/spot, explicitly write `leaving the chair and desk visibly empty behind them`.
 - **Differentiate secondary characters visually**: When other people enter or appear in the same frame, give them clearly distinct age, build, hair, and clothing colors from the protagonist, and explicitly state `no other person resembles the protagonist or wears the same outfit`.
-- **Exclude cloning in Negative Prompt**: Always include `duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces` in the Negative Prompt.
+- **Dual-box reinforcement**: When using a dual-box UI with a Negative Prompt field, also include `duplicated protagonist, cloned person, two identical people, doppelganger, residual figure left at desk, multiple copies of the same person, cloned faces`.
 
 ---
 
@@ -168,5 +177,5 @@ For grounded military/tactical training documentary scenes involving firearms, m
 ## Revision Discipline
 
 - When the user gives a short follow-up tweak (e.g., `"英文"`, `"要求亚洲女生"`, `"分成2个10s"`, `"一个一个鼓励，不要一拥而上"`, `"出去前很平常，出去后自信反差"`), apply the change cleanly while keeping all previously established constraints intact.
-- Never silently drop the **strict 10-second duration rule** (every prompt must be exactly 10s; auto-split into multiple 10s parts when a story exceeds 10s), **No Dialogue** audio rule, **fine facial pores clearly visible & zero beauty filter** (never softened into smooth/retouched/poreless skin, and never obscured by unrequested dark murky lighting), **preferred front-three-quarter side tracking camera (前侧机位，非 90° 正侧机位)**, **physical lighting contrast + atmospheric media + weathered material textures + muted desaturated documentary optics**, **pure positive walking direction & spatial geography lock (zero motion verbs in Negative Prompt)**, **single-instance character integrity (no cloning)**, **authentic handwriting causality (when writing appears)**, or **outfit/identity continuity** during rewrites.
+- Never silently drop the **strict 10-second duration rule** (every prompt must be exactly 10s; auto-split into multiple 10s parts when a story exceeds 10s), **single-box pure-positive output (omit `Negative Prompt:` by default unless a dual-box UI is requested)**, **No Dialogue** audio rule, **35mm indie-film realism anchor (avoiding `4K / National Geographic / expedition camera` glossy/CG triggers)**, **deliberately underexposed low-key ambient lighting with rich crushed black shadows (blocking AI automatic warm front fill-light)**, **anti-AI-template ordinary bone structure + fine visible facial pores + restrained subtle natural skin imperfections (with zero grime/frostbite SFX overkill)**, **matte light-absorbing textiles**, **physically achievable cinema camera moves (editorial cut instead of impossible close-up-to-aerial pullback)**, **pure positive walking direction & spatial geography lock (zero motion verbs anywhere)**, **single-instance character integrity (no cloning)**, **authentic handwriting causality (when writing appears)**, or **outfit/identity continuity** during rewrites.
 - End each major revision with a 1–2 sentence director's note highlighting the critical control point (and optionally a concise control-keyword line when helpful).
